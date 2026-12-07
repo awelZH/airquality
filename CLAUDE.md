@@ -69,7 +69,7 @@ column order and format must not change (the directory may change; external path
 * `tests/testthat/test-output-schema.R` checks names and column order against
   `tests/regression/baseline/` (outputs as of commit `c0cb59c`).
 
-## Status (2026-10-23)
+## Status (2026-12-07)
 
 * **Step 1 done**: exposition reworked.
 * **Step 2, phase 2a done** except the trends: emissions, monitoring, outcomes reworked; plots/report
@@ -96,9 +96,20 @@ column order and format must not change (the directory may change; external path
   2000 as population rasters (`airquality.methods` 0.11.0), `expo_years <- c(1990, 2000, 2010:year_last)`;
   new rows 1990/2000 in the three population exposition files and 2000 in the health outcomes (premature
   deaths only); rows from 2010 byte-identical on frozen inputs.
+* **Register and inventory of the data sources** (2026-10-23/26, decision 13): `ressources.csv` read by key,
+  inventory derived by the pipeline (`R/sources.R`, logged in `data/log/sources_inventory.csv` only on change),
+  both shown on "Allgemeines"; licenses from the source metadata (BAFU maps `terms_open` per geocat).
+* **Report refinements** (2026-10-26 to 2026-11-20; `notes/findings_plots.md`): "Luftqualität" shows the NO2 time
+  series and the threshold comparison each as tabset "Variante 1" (as before) / "Variante 2" (NO2 bands per site
+  class; median and min–max per site class with fixed slots and a capped size scale); threshold lines with mapped
+  colours/widths (keys as wide as the lines); year slider linear in time; the population over thresholds as a table
+  of 3-year means with shares; doughnut plot and commented eBC section removed.
+* **Regression stores track the settings** (2026-10-26, `notes/regression.md`): `run_pipeline()` passes
+  `envir = globalenv()`; stores created before the fix rebuild once.
 * All content changes so far are in `data/output/`: emissions, monitoring and ndep since commit
   `fc1e744`, health outcomes since `b9fe256` (last digits since the pipeline run of 2026-09-24), the
-  exposition years 1990/2000 since 2026-10-23.
+  exposition years 1990/2000 since 2026-10-23, the PM10/PM2.5 exposition 2025 from the final BAFU maps since
+  `a742f56` (2026-11-04; the health outcomes end in 2024).
 
 ## Decisions (summary; details, reasons and numbers in `notes/decisions.md`)
 

@@ -70,7 +70,9 @@ exceedance of the critical loads for nitrogen (no verification).
   they fell outside the rasters (194 of 20952 site values `NA`). `extract_at_sites()` swaps coordinates
   with `x < y` for the lookup (unambiguous in LV95) and returns them as given; now 0 `NA`. The error is
   also in `data_airquality_monitoring_y1.csv` (the contract) and was **not** changed there – open item
-  for `airquality.data` / a user decision.
+  for `airquality.data` / a user decision. **Fixed in `airquality.data` 0.2.0**: since the rerun of
+  2026-12-07 (`03e8241`) the output has the corrected coordinates (501 rows of the two sites, none with
+  the swapped ones); the swap in `extract_at_sites()` is inactive and can be removed.
 * **Pairs** (measured value and map value of the same site and year): NO2 1850 at 214 sites,
   O3_max_98p_m1 275/27, O3 peak season 270/27, PM10 214 (1998–2025), PM2.5 74/17. 532 NO2 rows of the
   monitoring data have no measured value (`NA`) and drop out.

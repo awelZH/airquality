@@ -66,29 +66,29 @@ year;pollutant;metric;parameter;concentration;population;population_cum;populati
 1990;NO2;Jahresmittel;NO2;70.5;80;1181766;0.9991857813581979;BAFU & BFS
 1990;NO2;Jahresmittel;NO2;71.5;521;1182287;0.9996262880169506;BAFU & BFS
 1990;NO2;Jahresmittel;NO2;73.5;442;1182729;1;BAFU & BFS
-1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;65;442;442;3.737119830493714e-4;BAFU & BFS
-1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;67;677;1119;9.46116988760739e-4;BAFU & BFS
-1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;69;1087;2206;0.0018651779063504827;BAFU & BFS
-1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;71;1053;3259;0.002755491748321044;BAFU & BFS
-1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;73;2084;5343;0.004517518383332107;BAFU & BFS
-1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;75;6600;11943;0.01009783306234987;BAFU & BFS
-1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;77;20493;32436;0.027424710140700026;BAFU & BFS
-1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;79;48998;81434;0.06885262811683826;BAFU & BFS
-1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;81;71053;152487;0.12892809764536087;BAFU & BFS
-1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;99460;251947;0.21302174885371036;BAFU & BFS
-1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;111345;363292;0.3071641939954123;BAFU & BFS
-1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;119640;482932;0.40832008008597065;BAFU & BFS
-1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;143699;626631;0.529817904185997;BAFU & BFS
-1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;168238;794869;0.6720635073630561;BAFU & BFS
-1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;160268;955137;0.8075704578140893;BAFU & BFS
-1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;95;114490;1069627;0.9043720074505656;BAFU & BFS
-1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;97;64963;1134590;0.9592983684343581;BAFU & BFS
-1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;99;24337;1158927;0.9798753560621242;BAFU & BFS
-1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;101;13013;1171940;0.9908778765042542;BAFU & BFS
-1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;103;6437;1178377;0.9963203743207446;BAFU & BFS
-1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;105;3091;1181468;0.998933821695418;BAFU & BFS
-1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;107;1089;1182557;0.9998545736174559;BAFU & BFS
-1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;109;172;1182729;1;BAFU & BFS
+1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;65;963;963;8.142186418021373e-4;BAFU & BFS
+1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;67;296;1259;0.001064487300133843;BAFU & BFS
+1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;69;1145;2404;0.0020325873467210154;BAFU & BFS
+1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;71;1266;3670;0.003102993162423514;BAFU & BFS
+1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;73;2504;6174;0.005220130731553889;BAFU & BFS
+1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;75;11389;17563;0.014849555561755904;BAFU & BFS
+1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;77;30183;47746;0.04036934919157305;BAFU & BFS
+1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;79;60690;108436;0.09168287917181366;BAFU & BFS
+1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;81;73185;181621;0.15356095944210382;BAFU & BFS
+1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;113337;294958;0.24938764501420022;BAFU & BFS
+1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;108476;403434;0.3411043442749776;BAFU & BFS
+1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;123224;526658;0.44529051033668743;BAFU & BFS
+1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;151390;678048;0.5732910920422176;BAFU & BFS
+1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;170315;848363;0.7172928033387191;BAFU & BFS
+1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;151343;999706;0.845253646439717;BAFU & BFS
+1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;95;96349;1096055;0.9267169402289113;BAFU & BFS
+1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;97;51055;1147110;0.9698840562800101;BAFU & BFS
+1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;99;16987;1164097;0.9842466025606881;BAFU & BFS
+1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;101;10759;1174856;0.9933433609897111;BAFU & BFS
+1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;103;4964;1179820;0.9975404340301117;BAFU & BFS
+1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;105;2095;1181915;0.9993117611895878;BAFU & BFS
+1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;107;751;1182666;0.9999467333598822;BAFU & BFS
+1990;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;109;63;1182729;1;BAFU & BFS
 1990;O3;typische Spitzenbelastung;O3_max_98p_m1;161;36;36;3.043926394477641e-5;BAFU & BFS
 1990;O3;typische Spitzenbelastung;O3_max_98p_m1;163;16;52;4.396782569801037e-5;BAFU & BFS
 1990;O3;typische Spitzenbelastung;O3_max_98p_m1;165;68;120;1.014642131492547e-4;BAFU & BFS
@@ -153,24 +153,24 @@ year;pollutant;metric;parameter;concentration;population;population_cum;populati
 2000;NO2;Jahresmittel;NO2;52.5;197;1251240;0.9991950476263488;BAFU & BFS
 2000;NO2;Jahresmittel;NO2;53.5;534;1251774;0.9996214807290569;BAFU & BFS
 2000;NO2;Jahresmittel;NO2;55.5;474;1252248;1;BAFU & BFS
-2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;69;217;217;1.732883582165833e-4;BAFU & BFS
-2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;71;880;1097;8.760245574359073e-4;BAFU & BFS
-2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;73;1757;2854;0.0022791012642863076;BAFU & BFS
-2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;75;1167;4021;0.003211025292114661;BAFU & BFS
-2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;77;3917;7938;0.006338999942503402;BAFU & BFS
-2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;79;22066;30004;0.02396011013792795;BAFU & BFS
-2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;81;77874;107878;0.08614747238566163;BAFU & BFS
-2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;116543;224421;0.17921450064204533;BAFU & BFS
-2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;148716;373137;0.2979737240546601;BAFU & BFS
-2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;160591;533728;0.426215893337422;BAFU & BFS
-2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;199323;733051;0.5853880381521871;BAFU & BFS
-2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;244872;977923;0.780933968351317;BAFU & BFS
-2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;168888;1146811;0.9158018220033093;BAFU & BFS
-2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;95;75794;1222605;0.9763281714165245;BAFU & BFS
-2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;97;21665;1244270;0.9936290575029866;BAFU & BFS
-2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;99;6330;1250600;0.9986839667541892;BAFU & BFS
-2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;101;1600;1252200;0.999961668934588;BAFU & BFS
-2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;103;48;1252248;1;BAFU & BFS
+2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;73;474;474;3.785192709431359e-4;BAFU & BFS
+2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;75;623;1097;8.760245574359073e-4;BAFU & BFS
+2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;77;1757;2854;0.0022791012642863076;BAFU & BFS
+2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;79;1471;4325;0.0034537887063904277;BAFU & BFS
+2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;81;3694;8019;0.00640368361538609;BAFU & BFS
+2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;26073;34092;0.02722463920884681;BAFU & BFS
+2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;84755;118847;0.09490691939615795;BAFU & BFS
+2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;117092;235939;0.188412359213191;BAFU & BFS
+2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;150623;386562;0.3086944439120685;BAFU & BFS
+2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;160463;547025;0.4368343970203985;BAFU & BFS
+2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;202205;749230;0.5983080028876069;BAFU & BFS
+2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;95;241567;990797;0.7912146795203506;BAFU & BFS
+2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;97;162793;1153590;0.9212152864288863;BAFU & BFS
+2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;99;71803;1225393;0.9785545674658693;BAFU & BFS
+2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;101;19508;1244901;0.9941329513003814;BAFU & BFS
+2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;103;6057;1250958;0.9989698526170535;BAFU & BFS
+2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;105;1250;1252208;0.99996805744549;BAFU & BFS
+2000;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;107;40;1252248;1;BAFU & BFS
 2000;O3;typische Spitzenbelastung;O3_max_98p_m1;143;9;9;7.187356003318961e-6;BAFU & BFS
 2000;O3;typische Spitzenbelastung;O3_max_98p_m1;145;278;287;2.2919679699472687e-4;BAFU & BFS
 2000;O3;typische Spitzenbelastung;O3_max_98p_m1;147;8452;8739;0.006978922679222711;BAFU & BFS
@@ -286,22 +286,23 @@ year;pollutant;metric;parameter;concentration;population;population_cum;populati
 2010;NO2;Jahresmittel;NO2;47.5;109;1376281;0.9993188351631986;BAFU & BFS
 2010;NO2;Jahresmittel;NO2;48.5;436;1376717;0.9996356390024413;BAFU & BFS
 2010;NO2;Jahresmittel;NO2;51.5;502;1377219;1;BAFU & BFS
-2010;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;69;502;502;3.6436099755862955e-4;BAFU & BFS
-2010;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;71;524;1026;7.447946612958263e-4;BAFU & BFS
-2010;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;73;1580;2605;0.0018917431509585692;BAFU & BFS
-2010;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;75;2598;5204;0.0037784631855953335;BAFU & BFS
-2010;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;77;12486;17690;0.012844753968969823;BAFU & BFS
-2010;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;79;48529;66219;0.04808158368269968;BAFU & BFS
-2010;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;81;108306;174525;0.12672264019650972;BAFU & BFS
-2010;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;157754;332279;0.24126824051818246;BAFU & BFS
-2010;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;173615;505894;0.36733016340442287;BAFU & BFS
-2010;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;226760;732654;0.5319807922814516;BAFU & BFS
-2010;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;312643;1045297;0.7589915143283937;BAFU & BFS
-2010;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;225606;1270903;0.9228039742914713;BAFU & BFS
-2010;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;85018;1355921;0.9845356405574828;BAFU & BFS
-2010;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;95;17515;1373436;0.9972532079411737;BAFU & BFS
-2010;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;97;3629;1377065;0.99988855952606;BAFU & BFS
-2010;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;99;153;1377219;1;BAFU & BFS
+2010;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;71;187;187;1.360866376423797e-4;BAFU & BFS
+2010;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;73;314;502;3.6436099755862955e-4;BAFU & BFS
+2010;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;75;1819;2320;0.0016847797494004228;BAFU & BFS
+2010;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;77;1790;4110;0.0029843490203057123;BAFU & BFS
+2010;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;79;5970;10080;0.0073192082036409095;BAFU & BFS
+2010;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;81;30569;40649;0.029515236298767667;BAFU & BFS
+2010;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;90269;130918;0.09505936507712896;BAFU & BFS
+2010;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;149915;280833;0.20391303332296618;BAFU & BFS
+2010;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;166957;447790;0.32514050540751127;BAFU & BFS
+2010;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;198708;646497;0.46942241329037715;BAFU & BFS
+2010;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;294627;941124;0.6833511467956557;BAFU & BFS
+2010;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;271886;1213010;0.8807676140706232;BAFU & BFS
+2010;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;95;128257;1341267;0.9738949166337371;BAFU & BFS
+2010;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;97;29158;1370425;0.995066703220674;BAFU & BFS
+2010;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;99;6098;1376523;0.9994944703626677;BAFU & BFS
+2010;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;101;691;1377214;0.9999963016795279;BAFU & BFS
+2010;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;103;5;1377219;1;BAFU & BFS
 2010;O3;typische Spitzenbelastung;O3_max_98p_m1;157;18;18;1.3273096570376907e-5;BAFU & BFS
 2010;O3;typische Spitzenbelastung;O3_max_98p_m1;159;66;84;6.110740494741135e-5;BAFU & BFS
 2010;O3;typische Spitzenbelastung;O3_max_98p_m1;161;482;566;4.110006875193525e-4;BAFU & BFS
@@ -408,20 +409,20 @@ year;pollutant;metric;parameter;concentration;population;population_cum;populati
 2011;NO2;Jahresmittel;NO2;45.5;462;1396064;0.999634326868414;BAFU & BFS
 2011;NO2;Jahresmittel;NO2;48.5;511;1396575;1;BAFU & BFS
 2011;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;75;511;511;3.656731315861045e-4;BAFU & BFS
-2011;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;77;1861;2372;0.0016983801683355007;BAFU & BFS
-2011;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;79;1874;4246;0.0030402045183939488;BAFU & BFS
-2011;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;81;11446;15692;0.011235835444117982;BAFU & BFS
-2011;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;53541;69233;0.049573110485432496;BAFU & BFS
-2011;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;106502;175735;0.12583288024346412;BAFU & BFS
-2011;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;174123;349858;0.25051149436749104;BAFU & BFS
-2011;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;187060;536918;0.38445325398477614;BAFU & BFS
-2011;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;258745;795662;0.5697240515049817;BAFU & BFS
-2011;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;337616;1133278;0.8114697796069418;BAFU & BFS
-2011;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;95;189991;1323270;0.947510585572509;BAFU & BFS
-2011;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;97;62154;1385423;0.9920148674601381;BAFU & BFS
-2011;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;99;9485;1394908;0.9988065083309486;BAFU & BFS
-2011;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;101;1639;1396548;0.99998034693024;BAFU & BFS
-2011;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;103;27;1396575;1;BAFU & BFS
+2011;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;77;462;973;6.967323749259562e-4;BAFU & BFS
+2011;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;79;1682;2655;0.0019010475973530773;BAFU & BFS
+2011;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;81;2682;5337;0.0038217249393947806;BAFU & BFS
+2011;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;17442;22779;0.016310779856644288;BAFU & BFS
+2011;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;72442;95221;0.06818177423558665;BAFU & BFS
+2011;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;123641;218862;0.15671353641523947;BAFU & BFS
+2011;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;181213;400076;0.286469134603315;BAFU & BFS
+2011;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;193089;593164;0.42472794381155066;BAFU & BFS
+2011;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;293581;886746;0.6349430777111853;BAFU & BFS
+2011;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;95;311872;1198617;0.8582547610405266;BAFU & BFS
+2011;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;97;152778;1351395;0.9676494383020773;BAFU & BFS
+2011;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;99;37354;1388749;0.9943962571855618;BAFU & BFS
+2011;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;101;7103;1395852;0.9994823946116617;BAFU & BFS
+2011;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;103;723;1396575;1;BAFU & BFS
 2011;O3;typische Spitzenbelastung;O3_max_98p_m1;143;1323;1323;9.470712665035984e-4;BAFU & BFS
 2011;O3;typische Spitzenbelastung;O3_max_98p_m1;145;10023;11346;0.00812431270752487;BAFU & BFS
 2011;O3;typische Spitzenbelastung;O3_max_98p_m1;147;34445;45791;0.032789207754011694;BAFU & BFS
@@ -523,21 +524,21 @@ year;pollutant;metric;parameter;concentration;population;population_cum;populati
 2012;NO2;Jahresmittel;NO2;43.5;349;1411697;0.9993269567215581;BAFU & BFS
 2012;NO2;Jahresmittel;NO2;44.5;434;1412131;0.9996342466082195;BAFU & BFS
 2012;NO2;Jahresmittel;NO2;47.5;517;1412648;1;BAFU & BFS
-2012;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;71;517;517;3.6575339178044155e-4;BAFU & BFS
-2012;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;73;753;1270;8.99119428400739e-4;BAFU & BFS
-2012;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;75;2363;3633;0.0025718177869555386;BAFU & BFS
-2012;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;77;4436;8069;0.005712234648439797;BAFU & BFS
-2012;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;79;31893;39963;0.028289122488879707;BAFU & BFS
-2012;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;81;92800;132763;0.09398166250189634;BAFU & BFS
-2012;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;159327;292090;0.20676738976887454;BAFU & BFS
-2012;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;187447;479537;0.33945939130148944;BAFU & BFS
-2012;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;238376;717913;0.5082036798570316;BAFU & BFS
-2012;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;350999;1068911;0.7566722172873336;BAFU & BFS
-2012;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;245834;1314745;0.9306956849999374;BAFU & BFS
-2012;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;80688;1395433;0.9878137988638008;BAFU & BFS
-2012;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;95;14683;1410116;0.9982076010423305;BAFU & BFS
-2012;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;97;2479;1412594;0.9999621904044841;BAFU & BFS
-2012;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;99;53;1412648;1;BAFU & BFS
+2012;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;73;517;517;3.6575339178044155e-4;BAFU & BFS
+2012;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;75;434;951;6.73043278441982e-4;BAFU & BFS
+2012;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;77;1642;2593;0.0018355041640583127;BAFU & BFS
+2012;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;79;2678;5271;0.003731120267963587;BAFU & BFS
+2012;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;81;18400;23671;0.01675646369771063;BAFU & BFS
+2012;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;76804;100475;0.07112547231120546;BAFU & BFS
+2012;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;140172;240647;0.17035170279948672;BAFU & BFS
+2012;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;191393;432040;0.30583702139667457;BAFU & BFS
+2012;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;210938;642978;0.4551579979375653;BAFU & BFS
+2012;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;330975;973953;0.6894518901906547;BAFU & BFS
+2012;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;291060;1265012;0.8954901451776677;BAFU & BFS
+2012;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;95;118119;1383132;0.9791057460003462;BAFU & BFS
+2012;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;97;24590;1407722;0.9965126973708588;BAFU & BFS
+2012;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;99;4711;1412432;0.9998473743904195;BAFU & BFS
+2012;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;101;216;1412648;1;BAFU & BFS
 2012;O3;typische Spitzenbelastung;O3_max_98p_m1;129;3;3;2.1416014189146976e-6;BAFU & BFS
 2012;O3;typische Spitzenbelastung;O3_max_98p_m1;131;158;161;1.1398417205597191e-4;BAFU & BFS
 2012;O3;typische Spitzenbelastung;O3_max_98p_m1;133;1568;1729;0.0012238344668249429;BAFU & BFS
@@ -636,22 +637,21 @@ year;pollutant;metric;parameter;concentration;population;population_cum;populati
 2013;NO2;Jahresmittel;NO2;46.5;452;1429171;0.9996541929334612;BAFU & BFS
 2013;NO2;Jahresmittel;NO2;48.5;317;1429488;0.9998760447174931;BAFU & BFS
 2013;NO2;Jahresmittel;NO2;49.5;177;1429665;1;BAFU & BFS
-2013;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;69;494;494;3.458070665387471e-4;BAFU & BFS
-2013;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;71;458;953;6.662452988084683e-4;BAFU & BFS
-2013;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;73;1646;2598;0.0018175513273739664;BAFU & BFS
-2013;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;75;3217;5816;0.0040678699769358196;BAFU & BFS
-2013;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;77;15373;21189;0.014821072321163076;BAFU & BFS
-2013;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;79;66846;88035;0.06157732617957287;BAFU & BFS
-2013;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;81;131499;219534;0.1535564788881076;BAFU & BFS
-2013;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;179975;399509;0.2794423277976698;BAFU & BFS
-2013;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;210058;609567;0.42637035513383054;BAFU & BFS
-2013;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;307386;916952;0.641375691128959;BAFU & BFS
-2013;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;310073;1227025;0.8582604448952336;BAFU & BFS
-2013;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;155766;1382791;0.967213193094865;BAFU & BFS
-2013;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;38832;1421623;0.9943746969274782;BAFU & BFS
-2013;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;95;7065;1428688;0.9993165202605261;BAFU & BFS
-2013;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;97;969;1429657;0.9999943524493202;BAFU & BFS
-2013;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;99;8;1429665;1;BAFU & BFS
+2013;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;73;494;494;3.458070665387472e-4;BAFU & BFS
+2013;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;75;2002;2497;0.0017464701216558596;BAFU & BFS
+2013;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;77;1842;4339;0.0030346304925056963;BAFU & BFS
+2013;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;79;7947;12286;0.008593549242219917;BAFU & BFS
+2013;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;81;46601;58887;0.04118913290057057;BAFU & BFS
+2013;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;117696;176583;0.1235136346396229;BAFU & BFS
+2013;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;172149;348732;0.243925556387969;BAFU & BFS
+2013;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;202127;550859;0.385306519161391;BAFU & BFS
+2013;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;270735;821594;0.5746761926183067;BAFU & BFS
+2013;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;342712;1164306;0.8143910168526279;BAFU & BFS
+2013;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;193381;1357687;0.9496541828107543;BAFU & BFS
+2013;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;95;59220;1416908;0.9910766533285321;BAFU & BFS
+2013;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;97;10762;1427669;0.9986041844142206;BAFU & BFS
+2013;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;99;1945;1429615;0.9999647293994273;BAFU & BFS
+2013;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;101;50;1429665;1;BAFU & BFS
 2013;O3;typische Spitzenbelastung;O3_max_98p_m1;139;10;10;7.033006925240242e-6;BAFU & BFS
 2013;O3;typische Spitzenbelastung;O3_max_98p_m1;141;425;436;3.0465295688128773e-4;BAFU & BFS
 2013;O3;typische Spitzenbelastung;O3_max_98p_m1;143;1633;2068;0.0014466736805127155;BAFU & BFS
@@ -755,20 +755,20 @@ year;pollutant;metric;parameter;concentration;population;population_cum;populati
 2014;NO2;Jahresmittel;NO2;42.5;617;1449865;0.9996085165196091;BAFU & BFS
 2014;NO2;Jahresmittel;NO2;43.5;78;1449943;0.9996619637323575;BAFU & BFS
 2014;NO2;Jahresmittel;NO2;45.5;490;1450433;1;BAFU & BFS
-2014;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;69;568;568;3.914834803908988e-4;BAFU & BFS
-2014;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;71;2095;2663;0.0018361291858499788;BAFU & BFS
-2014;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;73;2356;5019;0.003460568656685249;BAFU & BFS
-2014;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;75;16390;21410;0.014760819517357552;BAFU & BFS
-2014;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;77;66576;87986;0.060661553986667026;BAFU & BFS
-2014;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;79;144119;232104;0.16002397795193632;BAFU & BFS
-2014;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;81;201529;433633;0.2989680538405278;BAFU & BFS
-2014;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;220931;654564;0.4512888011354448;BAFU & BFS
-2014;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;345988;1000552;0.6898297785116465;BAFU & BFS
-2014;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;302454;1303005;0.8983561969371281;BAFU & BFS
-2014;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;120499;1423504;0.9814338392204173;BAFU & BFS
-2014;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;23002;1446506;0.9972927468005677;BAFU & BFS
-2014;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;3832;1450338;0.9999347140538334;BAFU & BFS
-2014;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;95;95;1450433;1;BAFU & BFS
+2014;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;71;490;490;3.38036267642496e-4;BAFU & BFS
+2014;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;73;2117;2607;0.0017972782542367267;BAFU & BFS
+2014;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;75;1926;4533;0.003125318511211841;BAFU & BFS
+2014;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;77;13356;17889;0.012333687357375904;BAFU & BFS
+2014;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;79;66882;84771;0.05844517616001042;BAFU & BFS
+2014;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;81;142565;227336;0.15673669351956065;BAFU & BFS
+2014;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;198452;425788;0.293559423931378;BAFU & BFS
+2014;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;217151;642939;0.4432741342467343;BAFU & BFS
+2014;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;342549;985488;0.6794440520242949;BAFU & BFS
+2014;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;311055;1296543;0.8939007634151621;BAFU & BFS
+2014;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;123965;1420508;0.9793681815605993;BAFU & BFS
+2014;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;25640;1446148;0.997045896016135;BAFU & BFS
+2014;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;95;4169;1450317;0.9999201407247352;BAFU & BFS
+2014;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;97;116;1450433;1;BAFU & BFS
 2014;O3;typische Spitzenbelastung;O3_max_98p_m1;127;17;17;1.1808055814234083e-5;BAFU & BFS
 2014;O3;typische Spitzenbelastung;O3_max_98p_m1;129;125;142;9.775606073615359e-5;BAFU & BFS
 2014;O3;typische Spitzenbelastung;O3_max_98p_m1;131;871;1012;6.98029120363453e-4;BAFU & BFS
@@ -862,22 +862,22 @@ year;pollutant;metric;parameter;concentration;population;population_cum;populati
 2015;NO2;Jahresmittel;NO2;46.5;645;1470175;0.9996953773611121;BAFU & BFS
 2015;NO2;Jahresmittel;NO2;49.5;276;1470451;0.9998829427612363;BAFU & BFS
 2015;NO2;Jahresmittel;NO2;50.5;172;1470623;1;BAFU & BFS
-2015;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;77;448;448;3.0462263888775655e-4;BAFU & BFS
-2015;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;79;670;1118;7.598894737632996e-4;BAFU & BFS
-2015;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;81;2295;3412;0.0023203676412505937;BAFU & BFS
-2015;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;2493;5905;0.0040154899197632704;BAFU & BFS
-2015;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;20876;26781;0.018210681769677124;BAFU & BFS
-2015;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;81268;108049;0.07347144296431575;BAFU & BFS
-2015;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;141668;249717;0.169803620294897;BAFU & BFS
-2015;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;197831;447548;0.30432556904933006;BAFU & BFS
-2015;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;209667;657215;0.44689595958364864;BAFU & BFS
-2015;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;95;314674;971889;0.660869226409348;BAFU & BFS
-2015;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;97;304172;1276062;0.8677015834595334;BAFU & BFS
-2015;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;99;147568;1423630;0.9680455405227978;BAFU & BFS
-2015;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;101;36964;1460594;0.9931804166059248;BAFU & BFS
-2015;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;103;8430;1469024;0.9989124775846407;BAFU & BFS
-2015;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;105;1563;1470587;0.9999753609492481;BAFU & BFS
-2015;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;107;36;1470623;1;BAFU & BFS
+2015;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;79;172;172;1.1705723876360982e-4;BAFU & BFS
+2015;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;81;276;448;3.0462263888775655e-4;BAFU & BFS
+2015;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;1938;2386;0.0016223315284154998;BAFU & BFS
+2015;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;1825;4210;0.0028629736081029053;BAFU & BFS
+2015;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;7485;11696;0.007952937067536766;BAFU & BFS
+2015;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;43229;54925;0.03734798437190766;BAFU & BFS
+2015;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;113530;168454;0.11454626811429647;BAFU & BFS
+2015;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;176339;344793;0.23445395495897886;BAFU & BFS
+2015;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;95;194601;539394;0.36677947334434863;BAFU & BFS
+2015;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;97;253410;792804;0.5390943063013882;BAFU & BFS
+2015;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;99;342744;1135548;0.7721543968857489;BAFU & BFS
+2015;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;101;229244;1364792;0.9280363341282339;BAFU & BFS
+2015;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;103;81208;1445999;0.9832562024924647;BAFU & BFS
+2015;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;105;20021;1466020;0.9968703629379325;BAFU & BFS
+2015;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;107;4291;1470311;0.9997879888031999;BAFU & BFS
+2015;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;109;312;1470623;1;BAFU & BFS
 2015;O3;typische Spitzenbelastung;O3_max_98p_m1;155;17;17;1.1636224004792625e-5;BAFU & BFS
 2015;O3;typische Spitzenbelastung;O3_max_98p_m1;157;297;314;2.1344329048233852e-4;BAFU & BFS
 2015;O3;typische Spitzenbelastung;O3_max_98p_m1;159;1260;1574;0.001070289452966011;BAFU & BFS
@@ -970,20 +970,20 @@ year;pollutant;metric;parameter;concentration;population;population_cum;populati
 2016;NO2;Jahresmittel;NO2;41.5;563;1491595;0.9996519741860055;BAFU & BFS
 2016;NO2;Jahresmittel;NO2;42.5;89;1491683;0.9997113274256014;BAFU & BFS
 2016;NO2;Jahresmittel;NO2;44.5;431;1492114;1;BAFU & BFS
-2016;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;69;431;431;2.886725743986159e-4;BAFU & BFS
-2016;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;71;2067;2497;0.0016736747293020662;BAFU & BFS
-2016;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;73;2444;4942;0.0033119071269145177;BAFU & BFS
-2016;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;75;15891;20833;0.013962056715250777;BAFU & BFS
-2016;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;77;76889;97722;0.06549227256199125;BAFU & BFS
-2016;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;79;158692;256414;0.17184610765191058;BAFU & BFS
-2016;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;81;214849;471263;0.31583608385646955;BAFU & BFS
-2016;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;231870;703134;0.47123312595839806;BAFU & BFS
-2016;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;382307;1085440;0.7274512308816017;BAFU & BFS
-2016;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;289515;1374955;0.9214810105243886;BAFU & BFS
-2016;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;94973;1469928;0.9851312786036136;BAFU & BFS
-2016;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;18996;1488924;0.9978621820307916;BAFU & BFS
-2016;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;3149;1492073;0.9999723005820547;BAFU & BFS
-2016;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;95;41;1492114;1;BAFU & BFS
+2016;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;71;431;431;2.886725743986159e-4;BAFU & BFS
+2016;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;73;1228;1658;0.0011114262197970553;BAFU & BFS
+2016;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;75;2093;3752;0.0025144338400087925;BAFU & BFS
+2016;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;77;8198;11950;0.008008467686558381;BAFU & BFS
+2016;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;79;52239;64188;0.04301847043769206;BAFU & BFS
+2016;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;81;128753;192941;0.1293072240173234;BAFU & BFS
+2016;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;205477;398418;0.267015767800758;BAFU & BFS
+2016;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;220712;619130;0.4149346079487765;BAFU & BFS
+2016;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;340496;959626;0.6431319728050222;BAFU & BFS
+2016;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;352711;1312337;0.8795155800202468;BAFU & BFS
+2016;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;144106;1456443;0.9760938774766239;BAFU & BFS
+2016;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;29750;1486193;0.9960320751055086;BAFU & BFS
+2016;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;95;5612;1491806;0.9997935070599341;BAFU & BFS
+2016;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;97;308;1492114;1;BAFU & BFS
 2016;O3;typische Spitzenbelastung;O3_max_98p_m1;125;3;3;2.028159887117177e-6;BAFU & BFS
 2016;O3;typische Spitzenbelastung;O3_max_98p_m1;127;16;19;1.2816612078129277e-5;BAFU & BFS
 2016;O3;typische Spitzenbelastung;O3_max_98p_m1;129;359;378;2.535798828428168e-4;BAFU & BFS
@@ -1071,20 +1071,20 @@ year;pollutant;metric;parameter;concentration;population;population_cum;populati
 2017;NO2;Jahresmittel;NO2;39.5;577;1507217;0.9991801557615771;BAFU & BFS
 2017;NO2;Jahresmittel;NO2;40.5;844;1508062;0.9997399484004915;BAFU & BFS
 2017;NO2;Jahresmittel;NO2;43.5;392;1508454;1;BAFU & BFS
-2017;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;73;392;392;2.600515995084523e-4;BAFU & BFS
-2017;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;75;850;1243;8.23835412389168e-4;BAFU & BFS
-2017;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;77;2307;3550;0.0023534535473470476;BAFU & BFS
-2017;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;79;6119;9669;0.006409817033725136;BAFU & BFS
-2017;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;81;43899;53568;0.03551157507762516;BAFU & BFS
-2017;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;131016;184584;0.1223660264229051;BAFU & BFS
-2017;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;212588;397171;0.2632967858063976;BAFU & BFS
-2017;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;227362;624533;0.4140218064347574;BAFU & BFS
-2017;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;347384;971917;0.6443135260241104;BAFU & BFS
-2017;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;366237;1338154;0.8871029538274857;BAFU & BFS
-2017;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;141683;1479837;0.9810292068876304;BAFU & BFS
-2017;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;95;25326;1505163;0.997818610036165;BAFU & BFS
-2017;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;97;3253;1508417;0.9999752469202733;BAFU & BFS
-2017;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;99;37;1508454;1;BAFU & BFS
+2017;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;75;392;392;2.600515995084523e-4;BAFU & BFS
+2017;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;77;850;1243;8.23835412389168e-4;BAFU & BFS
+2017;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;79;2307;3550;0.0023534535473470476;BAFU & BFS
+2017;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;81;5582;9132;0.006053748732268931;BAFU & BFS
+2017;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;41415;50546;0.03350873111185221;BAFU & BFS
+2017;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;134037;184584;0.1223660264229051;BAFU & BFS
+2017;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;212588;397171;0.2632967858063976;BAFU & BFS
+2017;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;227362;624533;0.4140218064347574;BAFU & BFS
+2017;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;347384;971917;0.6443135260241104;BAFU & BFS
+2017;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;366237;1338154;0.8871029538274857;BAFU & BFS
+2017;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;95;141683;1479837;0.9810292068876304;BAFU & BFS
+2017;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;97;24949;1504786;0.9975683641420391;BAFU & BFS
+2017;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;99;3623;1508408;0.9999698893388235;BAFU & BFS
+2017;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;101;45;1508454;1;BAFU & BFS
 2017;O3;typische Spitzenbelastung;O3_max_98p_m1;135;20;20;1.3338884292381763e-5;BAFU & BFS
 2017;O3;typische Spitzenbelastung;O3_max_98p_m1;137;149;169;1.1201993080600203e-4;BAFU & BFS
 2017;O3;typische Spitzenbelastung;O3_max_98p_m1;139;1098;1267;8.399006488859104e-4;BAFU & BFS
@@ -1164,18 +1164,19 @@ year;pollutant;metric;parameter;concentration;population;population_cum;populati
 2018;NO2;Jahresmittel;NO2;36.5;1007;1524524;0.9996171791061971;BAFU & BFS
 2018;NO2;Jahresmittel;NO2;37.5;366;1524890;0.9998570187023146;BAFU & BFS
 2018;NO2;Jahresmittel;NO2;39.5;218;1525108;1;BAFU & BFS
-2018;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;584;584;3.8282089380303427e-4;BAFU & BFS
-2018;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;2027;2611;0.0017117696280636641;BAFU & BFS
-2018;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;5541;8151;0.005344647485463103;BAFU & BFS
-2018;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;95;51091;59242;0.03884478972856029;BAFU & BFS
-2018;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;97;163739;222981;0.1462067155514959;BAFU & BFS
-2018;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;99;254875;477856;0.31332602328760645;BAFU & BFS
-2018;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;101;278879;756735;0.4961848753115561;BAFU & BFS
-2018;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;103;449445;1206180;0.7908818688962109;BAFU & BFS
-2018;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;105;263208;1469388;0.9634648240978757;BAFU & BFS
-2018;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;107;51581;1520969;0.9972860534915652;BAFU & BFS
-2018;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;109;4120;1525089;0.9999874558450171;BAFU & BFS
-2018;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;111;19;1525108;1;BAFU & BFS
+2018;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;218;218;1.4298129768547065e-4;BAFU & BFS
+2018;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;800;1018;6.675150191869303e-4;BAFU & BFS
+2018;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;2449;3467;0.002273096559797664;BAFU & BFS
+2018;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;95;11244;14711;0.009645862874772915;BAFU & BFS
+2018;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;97;72999;87710;0.057510780989065695;BAFU & BFS
+2018;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;99;189504;277214;0.1817667849246133;BAFU & BFS
+2018;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;101;244666;521880;0.3421922337937013;BAFU & BFS
+2018;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;103;313528;835408;0.5477697474968514;BAFU & BFS
+2018;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;105;455871;1291279;0.8466806382449003;BAFU & BFS
+2018;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;107;203712;1494991;0.9802527687295105;BAFU & BFS
+2018;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;109;28314;1523305;0.9988182459018591;BAFU & BFS
+2018;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;111;1798;1525104;0.999997356591015;BAFU & BFS
+2018;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;113;4;1525108;1;BAFU & BFS
 2018;O3;typische Spitzenbelastung;O3_max_98p_m1;151;3;3;1.982604033720197e-6;BAFU & BFS
 2018;O3;typische Spitzenbelastung;O3_max_98p_m1;153;36;39;2.5747368875574847e-5;BAFU & BFS
 2018;O3;typische Spitzenbelastung;O3_max_98p_m1;155;290;329;2.1573797536580112e-4;BAFU & BFS
@@ -1260,19 +1261,18 @@ year;pollutant;metric;parameter;concentration;population;population_cum;populati
 2019;NO2;Jahresmittel;NO2;35.5;746;1543027;0.9997370795907358;BAFU & BFS
 2019;NO2;Jahresmittel;NO2;36.5;88;1543115;0.9997943493828527;BAFU & BFS
 2019;NO2;Jahresmittel;NO2;38.5;317;1543433;1;BAFU & BFS
-2019;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;79;124;124;8.004755034532793e-5;BAFU & BFS
-2019;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;81;475;599;3.878695284513133e-4;BAFU & BFS
-2019;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;1874;2473;0.0016019736008600174;BAFU & BFS
-2019;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;3954;6426;0.0041637642866455705;BAFU & BFS
-2019;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;36254;42681;0.027653085214623806;BAFU & BFS
-2019;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;154294;196975;0.1276211976545327;BAFU & BFS
-2019;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;265024;461998;0.29933177485716955;BAFU & BFS
-2019;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;297768;759767;0.49225777875234894;BAFU & BFS
-2019;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;95;492699;1252466;0.8114805226653636;BAFU & BFS
-2019;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;97;250351;1502817;0.9736848380590198;BAFU & BFS
-2019;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;99;37639;1540456;0.9980714141595607;BAFU & BFS
-2019;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;101;2973;1543429;0.999997385980181;BAFU & BFS
-2019;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;103;4;1543433;1;BAFU & BFS
+2019;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;317;317;2.0565061714734656e-4;BAFU & BFS
+2019;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;1510;1827;0.00118376534975135;BAFU & BFS
+2019;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;2264;4091;0.002650309712082428;BAFU & BFS
+2019;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;21602;25693;0.01664649129589504;BAFU & BFS
+2019;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;122591;148284;0.09607397657780586;BAFU & BFS
+2019;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;236868;385152;0.2495422725231287;BAFU & BFS
+2019;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;95;272977;658129;0.426406122071101;BAFU & BFS
+2019;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;97;461132;1119262;0.7251767328883181;BAFU & BFS
+2019;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;99;336092;1455354;0.9429329921612996;BAFU & BFS
+2019;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;101;81344;1536698;0.9956363651102992;BAFU & BFS
+2019;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;103;6668;1543366;0.9999568961117709;BAFU & BFS
+2019;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;105;67;1543433;1;BAFU & BFS
 2019;O3;typische Spitzenbelastung;O3_max_98p_m1;149;3;3;1.9605634914620113e-6;BAFU & BFS
 2019;O3;typische Spitzenbelastung;O3_max_98p_m1;151;152;155;1.003683283443529e-4;BAFU & BFS
 2019;O3;typische Spitzenbelastung;O3_max_98p_m1;153;1049;1204;7.799727977214625e-4;BAFU & BFS
@@ -1354,21 +1354,20 @@ year;pollutant;metric;parameter;concentration;population;population_cum;populati
 2020;NO2;Jahresmittel;NO2;41.5;54;1557608;0.9999799865890022;BAFU & BFS
 2020;NO2;Jahresmittel;NO2;45.5;11;1557619;0.9999870881219368;BAFU & BFS
 2020;NO2;Jahresmittel;NO2;46.5;20;1557640;1;BAFU & BFS
-2020;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;69;31;31;2.0013410997784894e-5;BAFU & BFS
-2020;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;71;51;82;5.2846018892402015e-5;BAFU & BFS
-2020;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;73;3;85;5.478033039878944e-5;BAFU & BFS
-2020;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;75;134;219;1.40674968446164e-4;BAFU & BFS
-2020;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;77;908;1127;7.234834199075533e-4;BAFU & BFS
-2020;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;79;1372;2499;0.0016045760602201686;BAFU & BFS
-2020;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;81;4230;6730;0.004320361703048669;BAFU & BFS
-2020;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;13641;20371;0.013078013431972119;BAFU & BFS
-2020;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;50245;70616;0.04533530199005491;BAFU & BFS
-2020;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;212132;282748;0.1815234571255639;BAFU & BFS
-2020;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;531863;814612;0.5229782366968448;BAFU & BFS
-2020;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;595945;1410557;0.9055732323603818;BAFU & BFS
-2020;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;141670;1552227;0.9965252216898474;BAFU & BFS
-2020;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;95;5365;1557592;0.999969680675872;BAFU & BFS
-2020;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;97;47;1557640;1;BAFU & BFS
+2020;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;71;31;31;2.0013410997784894e-5;BAFU & BFS
+2020;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;75;54;85;5.478033039878944e-5;BAFU & BFS
+2020;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;77;120;205;1.316620956907789e-4;BAFU & BFS
+2020;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;79;731;936;6.009954900388176e-4;BAFU & BFS
+2020;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;81;1513;2449;0.0015723455634829228;BAFU & BFS
+2020;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;3747;6196;0.003978110205679666;BAFU & BFS
+2020;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;11557;17754;0.011397843424376159;BAFU & BFS
+2020;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;42733;60487;0.038832220980823146;BAFU & BFS
+2020;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;199451;259937;0.16687909262823594;BAFU & BFS
+2020;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;516251;776188;0.49831066935620216;BAFU & BFS
+2020;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;624586;1400774;0.8992928517953653;BAFU & BFS
+2020;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;95;151008;1551782;0.99623943003551;BAFU & BFS
+2020;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;97;5810;1557592;0.999969680675872;BAFU & BFS
+2020;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;99;47;1557640;1;BAFU & BFS
 2020;O3;typische Spitzenbelastung;O3_max_98p_m1;125;6;6;3.865884937419516e-6;BAFU & BFS
 2020;O3;typische Spitzenbelastung;O3_max_98p_m1;127;20;26;1.6769322179489465e-5;BAFU & BFS
 2020;O3;typische Spitzenbelastung;O3_max_98p_m1;129;712;738;4.74058761793417e-4;BAFU & BFS
@@ -1454,21 +1453,21 @@ year;pollutant;metric;parameter;concentration;population;population_cum;populati
 2021;NO2;Jahresmittel;NO2;40.5;3;1568819;0.9999545208576917;BAFU & BFS
 2021;NO2;Jahresmittel;NO2;41.5;36;1568855;0.9999775350610133;BAFU & BFS
 2021;NO2;Jahresmittel;NO2;45.5;35;1568891;1;BAFU & BFS
-2021;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;65;35;35;2.2464938986803432e-5;BAFU & BFS
-2021;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;67;36;71;4.547914230832393e-5;BAFU & BFS
-2021;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;69;3;74;4.739822791924371e-5;BAFU & BFS
-2021;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;71;159;233;1.4880050507766156e-4;BAFU & BFS
-2021;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;73;914;1147;7.311298834202512e-4;BAFU & BFS
-2021;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;75;2080;3227;0.0020570726184171934;BAFU & BFS
-2021;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;77;3715;6943;0.004425284286954031;BAFU & BFS
-2021;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;79;14960;21903;0.013960553730184153;BAFU & BFS
-2021;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;81;56772;78675;0.05014695282973172;BAFU & BFS
-2021;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;236599;315274;0.2009532059851731;BAFU & BFS
-2021;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;542412;857686;0.5466828320985664;BAFU & BFS
-2021;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;577258;1434944;0.9146233604255158;BAFU & BFS
-2021;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;128976;1563920;0.9968317734661966;BAFU & BFS
-2021;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;4944;1568863;0.9999827302381501;BAFU & BFS
-2021;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;27;1568891;1;BAFU & BFS
+2021;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;65;20;20;1.2837107992459106e-5;BAFU & BFS
+2021;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;67;15;35;2.2464938986803432e-5;BAFU & BFS
+2021;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;69;39;74;4.739822791924371e-5;BAFU & BFS
+2021;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;71;93;167;1.0654276507821439e-4;BAFU & BFS
+2021;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;73;368;536;3.414183818148858e-4;BAFU & BFS
+2021;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;75;1386;1922;0.0012248309393080835;BAFU & BFS
+2021;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;77;2964;4885;0.003113884543508032;BAFU & BFS
+2021;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;79;5867;10752;0.006853474062369036;BAFU & BFS
+2021;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;81;27183;37936;0.024179832807811018;BAFU & BFS
+2021;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;122585;160521;0.10231469043036306;BAFU & BFS
+2021;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;385673;546194;0.34814026273518645;BAFU & BFS
+2021;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;689840;1236034;0.787839392775373;BAFU & BFS
+2021;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;311424;1547458;0.9863388060385699;BAFU & BFS
+2021;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;21018;1568476;0.9997356564063108;BAFU & BFS
+2021;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;415;1568891;1;BAFU & BFS
 2021;O3;typische Spitzenbelastung;O3_max_98p_m1;135;9;9;5.756753095028044e-6;BAFU & BFS
 2021;O3;typische Spitzenbelastung;O3_max_98p_m1;137;1777;1786;0.0011386166409492824;BAFU & BFS
 2021;O3;typische Spitzenbelastung;O3_max_98p_m1;139;72854;74641;0.04757368401137137;BAFU & BFS
@@ -1547,20 +1546,20 @@ year;pollutant;metric;parameter;concentration;population;population_cum;populati
 2022;NO2;Jahresmittel;NO2;37.5;4;1584096;0.9999492516571185;BAFU & BFS
 2022;NO2;Jahresmittel;NO2;40.5;43;1584139;0.9999764858369946;BAFU & BFS
 2022;NO2;Jahresmittel;NO2;44.5;37;1584177;1;BAFU & BFS
-2022;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;75;37;37;2.3514163005318592e-5;BAFU & BFS
-2022;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;79;43;80;5.0748342881557676e-5;BAFU & BFS
-2022;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;81;123;203;1.2838693570186205e-4;BAFU & BFS
-2022;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;911;1114;7.031404741745494e-4;BAFU & BFS
-2022;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;1655;2769;0.0017481166214330045;BAFU & BFS
-2022;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;4156;6926;0.004371762497923566;BAFU & BFS
-2022;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;14726;21651;0.013667180822386034;BAFU & BFS
-2022;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;56841;78492;0.04954757568123773;BAFU & BFS
-2022;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;246025;324518;0.2048493666559953;BAFU & BFS
-2022;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;95;548835;873352;0.5512972857913094;BAFU & BFS
-2022;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;97;589185;1462538;0.9232163145944597;BAFU & BFS
-2022;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;99;118515;1581052;0.9980277987253285;BAFU & BFS
-2022;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;101;3112;1584164;0.9999923894338157;BAFU & BFS
-2022;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;103;12;1584177;1;BAFU & BFS
+2022;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;77;37;37;2.3514163005318592e-5;BAFU & BFS
+2022;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;81;43;80;5.0748342881557676e-5;BAFU & BFS
+2022;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;123;203;1.2838693570186205e-4;BAFU & BFS
+2022;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;950;1153;7.278709266049806e-4;BAFU & BFS
+2022;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;1645;2798;0.0017664913669098732;BAFU & BFS
+2022;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;4231;7029;0.0044370302429803015;BAFU & BFS
+2022;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;15817;22846;0.014421337412343813;BAFU & BFS
+2022;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;59722;82568;0.05212058499475068;BAFU & BFS
+2022;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;95;250268;332836;0.21010023034045905;BAFU & BFS
+2022;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;97;550074;882910;0.5573307824798972;BAFU & BFS
+2022;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;99;584202;1467113;0.926104233453071;BAFU & BFS
+2022;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;101;114099;1581212;0.9981286785333245;BAFU & BFS
+2022;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;103;2952;1584164;0.9999923894338157;BAFU & BFS
+2022;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;105;12;1584177;1;BAFU & BFS
 2022;O3;typische Spitzenbelastung;O3_max_98p_m1;135;9;9;5.707354530863644e-6;BAFU & BFS
 2022;O3;typische Spitzenbelastung;O3_max_98p_m1;137;251;260;1.6425199755679083e-4;BAFU & BFS
 2022;O3;typische Spitzenbelastung;O3_max_98p_m1;139;2221;2481;0.0015660096170066766;BAFU & BFS
@@ -1642,19 +1641,19 @@ year;pollutant;metric;parameter;concentration;population;population_cum;populati
 2023;NO2;Jahresmittel;NO2;32.5;4;1609566;0.9999525343537145;BAFU & BFS
 2023;NO2;Jahresmittel;NO2;35.5;42;1609608;0.999978726182239;BAFU & BFS
 2023;NO2;Jahresmittel;NO2;39.5;34;1609642;1;BAFU & BFS
-2023;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;73;34;34;2.1273817760960047e-5;BAFU & BFS
-2023;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;75;42;76;4.746564628551156e-5;BAFU & BFS
-2023;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;77;4;80;4.996844837503627e-5;BAFU & BFS
-2023;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;79;442;523;3.24650140170127e-4;BAFU & BFS
-2023;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;81;1598;2121;0.0013176836454363177;BAFU & BFS
-2023;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;3738;5859;0.003639746895693491;BAFU & BFS
-2023;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;13330;19189;0.011921147151513847;BAFU & BFS
-2023;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;65951;85140;0.05289346021747846;BAFU & BFS
-2023;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;310940;396079;0.24606665714392625;BAFU & BFS
-2023;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;682037;1078116;0.6697859590133421;BAFU & BFS
-2023;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;496669;1574785;0.9783445892278154;BAFU & BFS
-2023;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;95;34552;1609337;0.9998102236074747;BAFU & BFS
-2023;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;97;305;1609642;1;BAFU & BFS
+2023;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;75;34;34;2.1273817760960044e-5;BAFU & BFS
+2023;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;77;42;76;4.746564628551155e-5;BAFU & BFS
+2023;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;79;4;80;4.9968448375036264e-5;BAFU & BFS
+2023;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;81;634;714;4.437946935276148e-4;BAFU & BFS
+2023;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;1601;2315;0.0014381169286798617;BAFU & BFS
+2023;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;3964;6279;0.003900863998548692;BAFU & BFS
+2023;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;15106;21385;0.013285686080809107;BAFU & BFS
+2023;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;72038;93424;0.05804001672312114;BAFU & BFS
+2023;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;336437;429861;0.2670534542042637;BAFU & BFS
+2023;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;700992;1130852;0.702548638127672;BAFU & BFS
+2023;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;95;448281;1579133;0.9810458764462964;BAFU & BFS
+2023;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;97;30247;1609380;0.9998370264612424;BAFU & BFS
+2023;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;99;262;1609642;1;BAFU & BFS
 2023;O3;typische Spitzenbelastung;O3_max_98p_m1;143;125;125;7.793629513123863e-5;BAFU & BFS
 2023;O3;typische Spitzenbelastung;O3_max_98p_m1;145;9094;9219;0.005727080903698013;BAFU & BFS
 2023;O3;typische Spitzenbelastung;O3_max_98p_m1;147;107507;116726;0.07251332466703908;BAFU & BFS
@@ -1727,19 +1726,18 @@ year;pollutant;metric;parameter;concentration;population;population_cum;populati
 2024;NO2;Jahresmittel;NO2;34.5;42;1624121;0.9999776882405317;BAFU & BFS
 2024;NO2;Jahresmittel;NO2;37.5;18;1624139;0.9999888441202659;BAFU & BFS
 2024;NO2;Jahresmittel;NO2;38.5;18;1624157;1;BAFU & BFS
-2024;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;69;36;36;2.231175946821061e-5;BAFU & BFS
-2024;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;71;42;78;4.827223472406471e-5;BAFU & BFS
-2024;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;73;4;82;5.075131910942145e-5;BAFU & BFS
-2024;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;75;635;717;4.416325737089212e-4;BAFU & BFS
-2024;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;77;1571;2289;0.00140907843026624;BAFU & BFS
-2024;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;79;4462;6751;0.004156573253188744;BAFU & BFS
-2024;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;81;20771;27522;0.016945656900956407;BAFU & BFS
-2024;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;103840;131362;0.08088030254206706;BAFU & BFS
-2024;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;417149;548511;0.3377206498676995;BAFU & BFS
-2024;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;787384;1335895;0.8225159382661095;BAFU & BFS
-2024;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;279480;1615375;0.9945925593461693;BAFU & BFS
-2024;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;8744;1624119;0.9999764702608487;BAFU & BFS
-2024;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;38;1624157;1;BAFU & BFS
+2024;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;73;36;36;2.231175946821061e-5;BAFU & BFS
+2024;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;75;42;78;4.827223472406471e-5;BAFU & BFS
+2024;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;77;281;360;2.2157239023625326e-4;BAFU & BFS
+2024;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;79;1347;1707;0.0010511218870973562;BAFU & BFS
+2024;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;81;3111;4818;0.002966489606835529;BAFU & BFS
+2024;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;10729;15547;0.009572323185658678;BAFU & BFS
+2024;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;58618;74165;0.045663449891595584;BAFU & BFS
+2024;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;289643;363808;0.2239978477369751;BAFU & BFS
+2024;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;686671;1050479;0.6467840754417474;BAFU & BFS
+2024;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;522863;1573342;0.9687130064253138;BAFU & BFS
+2024;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;50394;1623736;0.9997405566358505;BAFU & BFS
+2024;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;95;421;1624157;1;BAFU & BFS
 2024;O3;typische Spitzenbelastung;O3_max_98p_m1;131;168;168;1.0326202377141104e-4;BAFU & BFS
 2024;O3;typische Spitzenbelastung;O3_max_98p_m1;133;11415;11583;0.007131248418818786;BAFU & BFS
 2024;O3;typische Spitzenbelastung;O3_max_98p_m1;135;37491;49074;0.030213669294597914;BAFU & BFS
@@ -1814,19 +1812,18 @@ year;pollutant;metric;parameter;concentration;population;population_cum;populati
 2025;NO2;Jahresmittel;NO2;33.5;64;1636968;0.9999521655691979;BAFU & BFS
 2025;NO2;Jahresmittel;NO2;36.5;42;1637010;0.9999778905061816;BAFU & BFS
 2025;NO2;Jahresmittel;NO2;39.5;36;1637046;1;BAFU & BFS
-2025;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;73;36;36;2.2109493818363135e-5;BAFU & BFS
-2025;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;75;42;78;4.783443080215834e-5;BAFU & BFS
-2025;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;77;68;147;8.962087842990665e-5;BAFU & BFS
-2025;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;79;319;466;2.8445215321235636e-4;BAFU & BFS
-2025;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;81;1386;1851;0.0011308486131981637;BAFU & BFS
-2025;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;3698;5549;0.0033897906165786117;BAFU & BFS
-2025;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;11513;17063;0.010422880824641096;BAFU & BFS
-2025;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;63343;80406;0.04911627687021706;BAFU & BFS
-2025;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;320020;400425;0.24460226754297987;BAFU & BFS
-2025;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;681851;1082277;0.6611154039272498;BAFU & BFS
-2025;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;493513;1575790;0.9625808504283044;BAFU & BFS
-2025;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;95;60631;1636421;0.9996178494147308;BAFU & BFS
-2025;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;97;626;1637046;1;BAFU & BFS
+2025;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;75;36;36;2.210949381836313e-5;BAFU & BFS
+2025;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;79;106;143;8.716426800564407e-5;BAFU & BFS
+2025;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;81;197;339;2.0723477122974306e-4;BAFU & BFS
+2025;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;83;1202;1541;9.414447586299146e-4;BAFU & BFS
+2025;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;85;2843;4384;0.002678279013779878;BAFU & BFS
+2025;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;87;7524;11909;0.007274508745257914;BAFU & BFS
+2025;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;89;44952;56860;0.03473348686461598;BAFU & BFS
+2025;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;91;226964;283824;0.17337568810130163;BAFU & BFS
+2025;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;93;598961;882785;0.5392547879947104;BAFU & BFS
+2025;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;95;628218;1511003;0.9230058785723753;BAFU & BFS
+2025;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;97;123190;1634194;0.9982574308810658;BAFU & BFS
+2025;O3;mittlere Sommertagbelastung;O3_peakseason_mean_d1_max_mean_h8gl;99;2853;1637046;1;BAFU & BFS
 2025;O3;typische Spitzenbelastung;O3_max_98p_m1;139;6;6;3.6799368740963384e-6;BAFU & BFS
 2025;O3;typische Spitzenbelastung;O3_max_98p_m1;141;930;936;5.715767511259763e-4;BAFU & BFS
 2025;O3;typische Spitzenbelastung;O3_max_98p_m1;143;142728;143664;0.08775298457427139;BAFU & BFS

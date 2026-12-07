@@ -167,7 +167,9 @@ Pattern for new or remaining sub-analyses: `R/outcomes.R` + `pipelines/outcomes.
 
 * Trends (Wirkungsmonitoring): data scripts and functions still WIP on the user's decision (unseeded
   random forest; the detailed trend plot runs up to the current calendar year, not `year_last`).
-* `airquality.data` 0.1.3 has x/y swapped for Dübendorf-EMPA and Zürich-Kaserne, also in
-  `data_airquality_monitoring_y1.csv` (not changed; the map extraction swaps them for the lookup).
+* `airquality.data` pinned to 0.2.0 (2026-12-07, see its `NEWS.md`): NABEL x/y fixed, so the swap in
+  `extract_at_sites()` is now inactive and can be removed; `data_airquality_monitoring_y1.csv` has the
+  corrected coordinates since the rerun of 2026-12-07 (`03e8241`). Also changed: NABEL site classes (Dübendorf-EMPA valid), NABEL d1
+  `O3` is the daily mean (maximum: `O3_max_h1`), NOx in ppb, met `Lrad` dropped (`wip/trends.R`).
 * Censuses 1990/2000: not verified whether `P9BTOT`/`P00BTOT` count the population by the definition of STATPOP
   `BBTOT` (a break 2000 → 2010 could only be documented); `notes/findings_exposition.md`.

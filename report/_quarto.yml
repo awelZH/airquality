@@ -1,0 +1,70 @@
+project:
+  type: website
+  render:
+    - index.qmd
+    - Schadstoffausstoss.qmd
+    - Luftqualität.qmd
+    - Wirkungsmonitoring.qmd
+    - Bevölkerungsbelastung.qmd
+    - Gesundheitsfolgen.qmd
+    - about.qmd
+  output-dir: ../docs
+  # pre-render: "read_plots.R"
+
+website:
+  title: "Luftqualität im Kanton Zürich"
+  navbar:
+    background: light
+    search: true
+    pinned: true
+    # logo: "logo/logo.png"
+    logo-href: "https://www.zh.ch/de/umwelt-tiere/luft-strahlung/luftqualitaet.html"
+    left:
+      - href: index.qmd
+        text: Allgemeines
+      - href: Schadstoffausstoss.qmd
+        text: Schadstoffausstoss
+      - href: Luftqualität.qmd
+        text: Luftqualität
+      - href: Wirkungsmonitoring.qmd
+        text: Wirkungsmonitoring
+      - href: Bevölkerungsbelastung.qmd
+        text: "Bevölkerungs- & Umweltbelastung"
+      - href: Gesundheitsfolgen.qmd
+        text: Gesundheitsfolgen
+    right: 
+      - href: about.qmd
+        text: Impressum
+
+lang: de-CH
+language:
+  title-block-author-single: "Autor"
+  title-block-affiliation-single: "Herausgeber"
+  title-block-published: "Stand"
+
+format:
+  html:
+    theme: 
+      light: flatly
+      dark: darkly
+    css: styles.css
+    include-after-body: year-slider.html
+    toc: true
+    toc_float:
+      collapsed: false
+
+lightbox: true
+fig-cap-location: margin
+reference-location: margin
+callout-appearance: default
+
+knitr:
+  opts_chunk: 
+    collapse: true
+    echo: false
+    warning: false
+    message: false
+    fig.width: 9
+    fig.asp: 0.5
+
+

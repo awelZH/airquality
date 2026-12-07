@@ -1,0 +1,198 @@
+# Building blocks shared by the report pages: bar time series, year slider, threshold lines. The plot catalog
+# (airquality.methods::plot_catalog(), airquality.methods::get_plot(), airquality.methods::catalog_entries()) and airquality.methods::print_tabset() come from airquality.methods.
+# Topic plots live in R/plot_<topic>.R (emissions, monitoring, exposition, outcomes, trends).
+
+
+#' Plot a yearly time series as bars, e.g. population-weighted means or health outcomes
+#'
+#' @param data Data with the columns used in `mapping`.
+#' @param mapping Aesthetic mapping (x = year, y = value, fill = scenario).
+#' @param ylims,ybreaks,ylabels Limits, breaks and labels of the y axis.
+#' @param titlelab,captionlab Title and caption, e.g. `ggplot2::ggtitle()` and `ggplot2::labs(caption = )`.
+#' @param theme ggplot2 theme.
+#'
+#' @return A ggplot object.
+#'
+#' @keywords internal
+ggplot_timeseries_bars <- function(data, mapping = ggplot2::aes(x = year, y = population_weighted_mean, fill = scenario), ylims = c(NA,NA),
+                                   ybreaks = ggplot2::waiver(), ylabels = ggplot2::waiver(), titlelab = NULL, captionlab = NULL,
+                                   theme = ggplot2::theme_minimal()) {
+
+  plot <-
+    ggplot2::ggplot(data, mapping = mapping) +
+    ggplot2::geom_bar(stat = "identity") +
+    ggplot2::geom_hline(yintercept = 0, color = "gray30", linetype = 2) +
+    ggplot2::scale_x_continuous(breaks = seq(1990,2100,5), expand = c(0.01,0.01)) +
+    ggplot2::scale_y_continuous(limits = ylims, breaks = ybreaks, labels = ylabels, expand = c(0.01,0.01)) +
+    ggplot2::scale_fill_manual(name = "Szenario", values = c("#50586C", "#DCE2F0")) +
+    titlelab +
+    captionlab +
+    theme
+
+  return(plot)
+}
+
+
+#' Axis labels with an apostrophe as thousands separator
+#'
+#' @param x Numbers.
+#'
+#' @return Character vector, e.g. "25'000".
+#'
+#' @keywords internal
+label_big_mark <- function(x) {
+  format(x, big.mark = "'", scientific = FALSE, trim = TRUE)
+}
+
+
+#' Print the plots of one parameter per year as a year slider (Quarto page)
+#'
+#' For a chunk with `#| output: asis`. Writes a `.year-slider` div with one `.year-panel` div per year and
+#' prints each plot as an ordinary figure into it; `report/year-slider.html` turns the panels into a slider,
+#' starting at the last year. A plot of all years (`year == "alle"`) is not part of the slider: it gets a
+#' tab of its own, next to a tab with the slider. Years are sorted by their last year, so labels of year
+#' ranges ("2023–2025") work as well.
+#'
+#' @param catalog Plot catalog as built by [airquality.methods::plot_catalog()].
+#' @param plot Name of the plot.
+#' @param parameter Parameter; `NULL` if the plot has none.
+#'
+#' @return `NULL`, invisibly; called for its output.
+#'
+#' @keywords internal
+print_year_slider <- function(catalog, plot, parameter = NULL) {
+
+  entries <- airquality.methods::catalog_entries(catalog, plot, parameter)
+  if (anyNA(entries$year)) cli::cli_abort("Plot {.val {plot}} has entries without year.", class = "airquality_plot_error")
+
+  all_years <- entries[entries$year == "alle", ]
+  entries <- entries[entries$year != "alle", ]
+  entries <- entries[order(as.numeric(stringr::str_extract(entries$year, "[0-9]{4}$"))), ]
+
+  if (nrow(all_years) == 0) return(print_slider_panels(entries))
+
+  airquality.methods::print_tabset(list(
+    "alle Jahre" = all_years$figure[[1]],
+    "einzelne Jahre" = \() print_slider_panels(entries)
+  ))
+}
+
+
+# the panels of one slider: one .year-panel per year inside a .year-slider, starting at the last year
+print_slider_panels <- function(entries) {
+
+  cat("\n\n::: {.year-slider data-start=\"", entries$year[nrow(entries)], "\"}\n\n", sep = "")
+  purrr::walk2(entries$year, entries$figure, \(year, figure) {
+    cat("::: {.year-panel data-year=\"", year, "\"}\n\n", sep = "")
+    print(figure)
+    cat("\n\n:::\n\n")
+  })
+  cat(":::\n\n")
+
+  invisible(NULL)
+}
+
+
+#' Setting of one parameter from a list of settings per parameter
+#'
+#' @param settings Named list, one element per parameter (e.g. `plot_axes_timeseries` of
+#'   `report/plots/_plot_setup.R`).
+#' @param parameter Parameter.
+#'
+#' @return The element of `parameter`. Stops with an error of class `airquality_plot_error` if there is
+#'   none, naming the parameters with a setting.
+#'
+#' @keywords internal
+parameter_setting <- function(settings, parameter) {
+  if (!parameter %in% names(settings)) {
+    cli::cli_abort(
+      "No plot setting for parameter {.val {parameter}}; settings exist for {.val {names(settings)}}.",
+      class = "airquality_plot_error"
+    )
+  }
+  settings[[parameter]]
+}
+
+
+#' Add threshold lines to a plot, named in the legend
+#'
+#' The lines are drawn from their labels, so ggplot2 puts them into the legend (line type per label,
+#' colours through `override.aes`) instead of writing the labels into the panel.
+#'
+#' @param plot A ggplot object.
+#' @param threshold Threshold lines as returned by [extract_threshold()] (`value`, `labels`, `color`,
+#'   `linetype`, `linesize`); nothing is added for `value = NA`.
+#' @param direction Whether the lines are vertical (value on the x axis) or horizontal.
+#' @param legend_position Position of this legend; the other legends of the plot keep theirs.
+#' @param legend_title Title of this legend; `NULL` where it is the only legend of the plot and the
+#'   labels speak for themselves.
+#'
+#' @return The plot.
+#'
+#' @keywords internal
+add_threshold_lines <- function(plot, threshold, direction = c("vertical", "horizontal"), legend_position = "bottom",
+                                legend_title = "Referenz") {
+
+  direction <- rlang::arg_match(direction)
+  if (is.na(sum(threshold$value))) return(plot)
+
+  # colour and width as columns taken as they are (I()): a faceted plot repeats the data of the layer in every
+  # panel, fixed vectors of colours would not be repeated; I() needs no scale, and the layer stays out of the
+  # colour legend of the data
+  lines <- tibble::tibble(label = factor(threshold$labels, levels = threshold$labels), value = threshold$value,
+                          colour = threshold$color, linewidth = threshold$linesize)
+  line <- if (direction == "vertical") {
+    ggplot2::geom_vline(data = lines, mapping = ggplot2::aes(xintercept = value, linetype = label,
+                                                             color = I(colour), linewidth = I(linewidth)),
+                        show.legend = c(colour = FALSE))
+  } else {
+    ggplot2::geom_hline(data = lines, mapping = ggplot2::aes(yintercept = value, linetype = label,
+                                                             color = I(colour), linewidth = I(linewidth)),
+                        show.legend = c(colour = FALSE))
+  }
+
+  plot +
+    line +
+    # the keys as wide as their lines (a width mapped with I() does not reach the keys)
+    threshold_legend(threshold$labels, threshold$color, threshold$linetype, legend_position, legend_title,
+                     linewidths = threshold$linesize)
+}
+
+
+#' Legend of the threshold lines
+#'
+#' The line type carries the label, so the legend names the thresholds; the colours come back through
+#' `override.aes`, because the colour aesthetic usually belongs to the data of the plot.
+#'
+#' @param labels,colours,linetypes Label, colour and line type per threshold.
+#' @param position Position of this legend; the other legends of the plot keep theirs.
+#' @param title Title of this legend; `NULL` for none, which also moves the legend closer to the axis.
+#' @param linewidths Line width per threshold for the keys, `NULL` to keep the width of the layer.
+#'
+#' @return A list of ggplot2 scales and guides, to be added to a plot.
+#'
+#' @keywords internal
+threshold_legend <- function(labels, colours, linetypes, position = "bottom", title = "Referenz", linewidths = NULL) {
+  list(
+    ggplot2::scale_linetype_manual(name = title, values = rlang::set_names(linetypes, labels)),
+    # the title comes with this guide, also in plots whose theme hides the legend titles
+    ggplot2::guides(linetype = ggplot2::guide_legend(
+      position = position,
+      override.aes = c(list(color = colours), if (!is.null(linewidths)) list(linewidth = linewidths)),
+      theme = ggplot2::theme(legend.title = if (is.null(title)) ggplot2::element_blank() else ggplot2::element_text())
+    )),
+    if (is.null(title)) threshold_legend_spacing()
+  )
+}
+
+
+#' Space between the axis title and a threshold legend without title
+#'
+#' Add it after a complete theme, which would drop the setting again.
+#'
+#' @return A ggplot2 theme.
+#'
+#' @keywords internal
+threshold_legend_spacing <- function() {
+  ggplot2::theme(legend.box.spacing = ggplot2::unit(4, "pt"))
+}

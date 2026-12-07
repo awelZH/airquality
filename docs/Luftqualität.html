@@ -1,18 +1,24 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="de-CH" xml:lang="de-CH"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.6.42">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>Luftqualität – Luftqualität im Kanton Zürich</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -29,17 +35,20 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-2f5df379a58b258e96c21c0638c20c03.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b53751a350365c71b6c909e95f209ed1.css" rel="prefetch" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-4f9758ce6a6fa4f6a8691dce35aeaafa.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-b94fd063c2f1152eaccff40467ed43b0.min.css" rel="prefetch" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-af467efb9f768b41b44815262e2afefa.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-1033933cf7a2d68ded238f413a38f9a9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-af467efb9f768b41b44815262e2afefa.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -57,17 +66,17 @@ ul.task-list li input[type="checkbox"] {
   ],
   "show-item-context": false,
   "language": {
-    "search-no-results-text": "No results",
-    "search-matching-documents-text": "matching documents",
-    "search-copy-link-title": "Copy link to search",
-    "search-hide-matches-text": "Hide additional matches",
-    "search-more-match-text": "more match in this document",
-    "search-more-matches-text": "more matches in this document",
-    "search-clear-button-title": "Clear",
+    "search-no-results-text": "Keine Treffer",
+    "search-matching-documents-text": "Treffer",
+    "search-copy-link-title": "Link in die Suche kopieren",
+    "search-hide-matches-text": "Zusätzliche Treffer verbergen",
+    "search-more-match-text": "weitere Treffer in diesem Dokument",
+    "search-more-matches-text": "weitere Treffer in diesem Dokument",
+    "search-clear-button-title": "Zurücksetzen",
     "search-text-placeholder": "",
-    "search-detached-cancel-button-title": "Cancel",
-    "search-submit-button-title": "Submit",
-    "search-label": "Search"
+    "search-detached-cancel-button-title": "Abbrechen",
+    "search-submit-button-title": "Abschicken",
+    "search-label": "Suchen"
   }
 }</script>
 
@@ -75,19 +84,181 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-fixed">
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
-    <a class="navbar-brand" href="https://www.zh.ch/de/baudirektion/amt-fuer-abfall-wasser-energie-luft.html">
+    <a class="navbar-brand" href="https://www.zh.ch/de/umwelt-tiere/luft-strahlung/luftqualitaet.html">
     <span class="navbar-title">Luftqualität im Kanton Zürich</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+            <div id="quarto-search" class="" title="Suchen"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Navigation umschalten" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -105,12 +276,12 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Luftqualität</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./Trends.html"> 
-<span class="menu-text">Trends</span></a>
+    <a class="nav-link" href="./Wirkungsmonitoring.html"> 
+<span class="menu-text">Wirkungsmonitoring</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./Belastungsverteilung.html"> 
-<span class="menu-text">Belastungsverteilung</span></a>
+    <a class="nav-link" href="./Bevölkerungsbelastung.html"> 
+<span class="menu-text">Bevölkerungs- &amp; Umweltbelastung</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./Gesundheitsfolgen.html"> 
@@ -120,12 +291,12 @@ ul.task-list li input[type="checkbox"] {
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link" href="./about.html"> 
-<span class="menu-text">About</span></a>
+<span class="menu-text">Impressum</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
-  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Dunkelmodus umschalten"><i class="bi"></i></a>
 </div>
       </div> <!-- /container-fluid -->
     </nav>
@@ -136,7 +307,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
+    <h2 id="toc-title">Auf dieser Seite</h2>
    
   <ul>
   <li><a href="#übersicht" id="toc-übersicht" class="nav-link active" data-scroll-target="#übersicht">Übersicht</a></li>
@@ -151,6 +322,7 @@ ul.task-list li input[type="checkbox"] {
     </div>
 <!-- main -->
 <main class="content page-columns page-full" id="quarto-document-content">
+
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -171,551 +343,1772 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Hier werden ausgewählte Luftqualitäts-Messdaten aus dem interkantonalen Messnetz zur <a href="https://www.ostluft.ch/">Luftqualitätsüberwachung der Ostschweizer Kantone und des Fürstentums Liechtenstein Ostluft</a> sowie aus dem <a href="https://www.bafu.admin.ch/bafu/de/home/themen/luft/zustand/daten/nationales-beobachtungsnetz-fuer-luftfremdstoffe--nabel-.html">nationalen Beobachtungsnetz für Luftfremdstoffe NABEL</a> im Kanton Zürich dargestellt. Belastungskarten mit flächendeckenden Informationen zur Luftqualität finden sich im <a href="https://geo.zh.ch/maps">GIS-Browser des Kantons Zürich</a>. In Darstellungen der Langzeitverläufe der Schadstoffkonzentrationen (Immissionsverläufe) werden die aktuellen Grenzwerte über den Gesamtzeitraum konstant dargestellt, auch wenn sie erst ab einem bestimmten Zeitpunkt in der <a href="https://www.fedlex.admin.ch/eli/cc/1986/208_208_208/de">Luftreinhalteverordnung des Bundes</a> eingeführt oder angepasst wurden. Das Gleiche gilt für die <a href="https://www.who.int/publications/i/item/9789240034228">Richtwerte der Weltgesundheitsorganisation WHO</a>. <!-- bzw. dem [GIS-Browser des Bundes](https://map.geo.admin.ch/). --></p>
+<p>Hier werden ausgewählte Luftqualitäts-Messdaten aus dem interkantonalen Messnetz zur <a href="https://www.ostluft.ch/">Luftqualitätsüberwachung der Ostschweizer Kantone und des Fürstentums Liechtenstein Ostluft</a> sowie aus dem <a href="https://www.bafu.admin.ch/bafu/de/home/themen/luft/zustand/daten/nationales-beobachtungsnetz-fuer-luftfremdstoffe--nabel-.html">nationalen Beobachtungsnetz für Luftfremdstoffe NABEL</a> im Kanton Zürich dargestellt. Belastungskarten mit flächendeckenden Informationen zur Luftqualität finden sich im <a href="https://geo.zh.ch/maps">GIS-Browser des Kantons Zürich</a>. Bei den einzelnen Schadstoffen sind die modellierten Belastungskarten des Bundesamts für Umwelt (BAFU) für den Kanton Zürich dargestellt, zusammen mit einem Vergleich der Kartenwerte an den Messorten mit den Messwerten als allgemeine Modellverifikation. In Darstellungen der Langzeitverläufe der Schadstoffkonzentrationen (Immissionsverläufe) werden die aktuellen Grenzwerte über den Gesamtzeitraum konstant dargestellt, auch wenn sie erst ab einem bestimmten Zeitpunkt in der <a href="https://www.fedlex.admin.ch/eli/cc/1986/208_208_208/de">Luftreinhalteverordnung des Bundes</a> eingeführt oder angepasst wurden. Das Gleiche gilt für die <a href="https://www.who.int/publications/i/item/9789240034228">Richtwerte der Weltgesundheitsorganisation WHO</a>. <!-- bzw. dem [GIS-Browser des Bundes](https://map.geo.admin.ch/). --></p>
 <section id="übersicht" class="level3 page-columns page-full">
 <h3 class="anchored" data-anchor-id="übersicht">Übersicht</h3>
-<div class="page-columns page-full">
-<div class="cell page-columns page-full">
-<div class="cell-output-display page-columns page-full">
-<div id="fig-grenzwertvergleich" class="quarto-float quarto-figure quarto-figure-center anchored page-columns page-full" width="864">
-<figure class="quarto-float quarto-float-fig figure page-columns page-full">
-<div aria-describedby="fig-grenzwertvergleich-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca" class="page-columns page-full">
-<a href="Luftqualität_files/figure-html/fig-grenzwertvergleich-1.png" class="lightbox page-columns page-full" data-gallery="quarto-lightbox-gallery-1" title="Figure&nbsp;1: "><img src="Luftqualität_files/figure-html/fig-grenzwertvergleich-1.png" id="fig-grenzwertvergleich" class="img-fluid figure-img column-body-outset" width="864"></a>
+<div class="tabset-margin-container"></div><div class="panel-tabset page-columns page-full">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href="">Variante 1</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href="">Variante 2</a></li></ul>
+<div class="tab-content page-columns page-full">
+<div id="tabset-1-1" class="tab-pane active page-columns page-full" role="tabpanel" aria-labelledby="tabset-1-1-tab">
+<div class="column-body-outset">
+<div class="year-slider" data-start="2023–2025">
+<div class="year-panel" data-year="1990–1992">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-1.png" class="img-fluid" width="864"></a></p>
 </div>
-<figcaption class="quarto-float-caption-margin quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-grenzwertvergleich-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;1
-</figcaption>
-</figure>
+<div class="year-panel" data-year="1991–1993">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-2.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-2.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1992–1994">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-3.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-3.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1993–1995">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-4.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-4.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1994–1996">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-5.png" class="lightbox" data-gallery="quarto-lightbox-gallery-5"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-5.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1995–1997">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-6.png" class="lightbox" data-gallery="quarto-lightbox-gallery-6"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-6.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1996–1998">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-7.png" class="lightbox" data-gallery="quarto-lightbox-gallery-7"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-7.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1997–1999">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-8.png" class="lightbox" data-gallery="quarto-lightbox-gallery-8"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-8.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1998–2000">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-9.png" class="lightbox" data-gallery="quarto-lightbox-gallery-9"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-9.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1999–2001">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-10.png" class="lightbox" data-gallery="quarto-lightbox-gallery-10"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-10.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2000–2002">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-11.png" class="lightbox" data-gallery="quarto-lightbox-gallery-11"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-11.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2001–2003">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-12.png" class="lightbox" data-gallery="quarto-lightbox-gallery-12"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-12.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2002–2004">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-13.png" class="lightbox" data-gallery="quarto-lightbox-gallery-13"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-13.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2003–2005">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-14.png" class="lightbox" data-gallery="quarto-lightbox-gallery-14"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-14.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2004–2006">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-15.png" class="lightbox" data-gallery="quarto-lightbox-gallery-15"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-15.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2005–2007">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-16.png" class="lightbox" data-gallery="quarto-lightbox-gallery-16"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-16.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2006–2008">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-17.png" class="lightbox" data-gallery="quarto-lightbox-gallery-17"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-17.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2007–2009">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-18.png" class="lightbox" data-gallery="quarto-lightbox-gallery-18"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-18.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2008–2010">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-19.png" class="lightbox" data-gallery="quarto-lightbox-gallery-19"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-19.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2009–2011">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-20.png" class="lightbox" data-gallery="quarto-lightbox-gallery-20"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-20.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2010–2012">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-21.png" class="lightbox" data-gallery="quarto-lightbox-gallery-21"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-21.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2011–2013">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-22.png" class="lightbox" data-gallery="quarto-lightbox-gallery-22"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-22.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2012–2014">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-23.png" class="lightbox" data-gallery="quarto-lightbox-gallery-23"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-23.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2013–2015">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-24.png" class="lightbox" data-gallery="quarto-lightbox-gallery-24"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-24.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2014–2016">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-25.png" class="lightbox" data-gallery="quarto-lightbox-gallery-25"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-25.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2015–2017">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-26.png" class="lightbox" data-gallery="quarto-lightbox-gallery-26"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-26.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2016–2018">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-27.png" class="lightbox" data-gallery="quarto-lightbox-gallery-27"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-27.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2017–2019">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-28.png" class="lightbox" data-gallery="quarto-lightbox-gallery-28"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-28.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2018–2020">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-29.png" class="lightbox" data-gallery="quarto-lightbox-gallery-29"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-29.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2019–2021">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-30.png" class="lightbox" data-gallery="quarto-lightbox-gallery-30"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-30.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2020–2022">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-31.png" class="lightbox" data-gallery="quarto-lightbox-gallery-31"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-31.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2021–2023">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-32.png" class="lightbox" data-gallery="quarto-lightbox-gallery-32"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-32.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2022–2024">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-33.png" class="lightbox" data-gallery="quarto-lightbox-gallery-33"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-33.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2023–2025">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-34.png" class="lightbox" data-gallery="quarto-lightbox-gallery-34"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-34.png" class="img-fluid" width="864"></a></p>
+</div>
+</div>
+</div>
+</div>
+<div id="tabset-1-2" class="tab-pane page-columns page-full" role="tabpanel" aria-labelledby="tabset-1-2-tab">
+<div class="column-body-outset">
+<div class="year-slider" data-start="2023–2025">
+<div class="year-panel" data-year="1990–1992">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-35"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-1.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1991–1993">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-2.png" class="lightbox" data-gallery="quarto-lightbox-gallery-36"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-2.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1992–1994">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-3.png" class="lightbox" data-gallery="quarto-lightbox-gallery-37"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-3.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1993–1995">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-4.png" class="lightbox" data-gallery="quarto-lightbox-gallery-38"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-4.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1994–1996">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-5.png" class="lightbox" data-gallery="quarto-lightbox-gallery-39"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-5.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1995–1997">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-6.png" class="lightbox" data-gallery="quarto-lightbox-gallery-40"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-6.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1996–1998">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-7.png" class="lightbox" data-gallery="quarto-lightbox-gallery-41"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-7.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1997–1999">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-8.png" class="lightbox" data-gallery="quarto-lightbox-gallery-42"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-8.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1998–2000">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-9.png" class="lightbox" data-gallery="quarto-lightbox-gallery-43"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-9.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1999–2001">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-10.png" class="lightbox" data-gallery="quarto-lightbox-gallery-44"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-10.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2000–2002">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-11.png" class="lightbox" data-gallery="quarto-lightbox-gallery-45"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-11.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2001–2003">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-12.png" class="lightbox" data-gallery="quarto-lightbox-gallery-46"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-12.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2002–2004">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-13.png" class="lightbox" data-gallery="quarto-lightbox-gallery-47"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-13.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2003–2005">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-14.png" class="lightbox" data-gallery="quarto-lightbox-gallery-48"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-14.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2004–2006">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-15.png" class="lightbox" data-gallery="quarto-lightbox-gallery-49"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-15.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2005–2007">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-16.png" class="lightbox" data-gallery="quarto-lightbox-gallery-50"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-16.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2006–2008">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-17.png" class="lightbox" data-gallery="quarto-lightbox-gallery-51"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-17.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2007–2009">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-18.png" class="lightbox" data-gallery="quarto-lightbox-gallery-52"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-18.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2008–2010">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-19.png" class="lightbox" data-gallery="quarto-lightbox-gallery-53"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-19.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2009–2011">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-20.png" class="lightbox" data-gallery="quarto-lightbox-gallery-54"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-20.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2010–2012">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-21.png" class="lightbox" data-gallery="quarto-lightbox-gallery-55"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-21.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2011–2013">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-22.png" class="lightbox" data-gallery="quarto-lightbox-gallery-56"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-22.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2012–2014">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-23.png" class="lightbox" data-gallery="quarto-lightbox-gallery-57"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-23.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2013–2015">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-24.png" class="lightbox" data-gallery="quarto-lightbox-gallery-58"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-24.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2014–2016">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-25.png" class="lightbox" data-gallery="quarto-lightbox-gallery-59"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-25.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2015–2017">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-26.png" class="lightbox" data-gallery="quarto-lightbox-gallery-60"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-26.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2016–2018">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-27.png" class="lightbox" data-gallery="quarto-lightbox-gallery-61"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-27.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2017–2019">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-28.png" class="lightbox" data-gallery="quarto-lightbox-gallery-62"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-28.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2018–2020">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-29.png" class="lightbox" data-gallery="quarto-lightbox-gallery-63"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-29.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2019–2021">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-30.png" class="lightbox" data-gallery="quarto-lightbox-gallery-64"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-30.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2020–2022">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-31.png" class="lightbox" data-gallery="quarto-lightbox-gallery-65"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-31.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2021–2023">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-32.png" class="lightbox" data-gallery="quarto-lightbox-gallery-66"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-32.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2022–2024">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-33.png" class="lightbox" data-gallery="quarto-lightbox-gallery-67"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-33.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2023–2025">
+<p><a href="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-34.png" class="lightbox" data-gallery="quarto-lightbox-gallery-68"><img src="Luftqualität_files/figure-html/slider-grenzwertvergleich-range-34.png" class="img-fluid" width="864"></a></p>
+</div>
+</div>
 </div>
 </div>
 </div>
 </div>
 </section>
-<section id="stickstoffdioxid" class="level3 page-columns page-full">
+<section id="stickstoffdioxid" class="level3">
 <h3 class="anchored" data-anchor-id="stickstoffdioxid">Stickstoffdioxid</h3>
-<div class="cell page-columns page-full">
-<div class="cell-output-display page-columns page-full">
-<div id="fig-ts-no2" class="quarto-float quarto-figure quarto-figure-center anchored page-columns page-full" width="864">
-<figure class="quarto-float quarto-float-fig figure page-columns page-full">
-<div aria-describedby="fig-ts-no2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="Luftqualität_files/figure-html/fig-ts-no2-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figure&nbsp;2: "><img src="Luftqualität_files/figure-html/fig-ts-no2-1.png" id="fig-ts-no2" class="img-fluid figure-img" width="864"></a>
-</div>
-<figcaption class="quarto-float-caption-margin quarto-float-caption quarto-float-fig quarto-uncaptioned margin-caption" id="fig-ts-no2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;2
-</figcaption>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-2-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-1" role="tab" aria-controls="tabset-2-1" aria-selected="true" href="">Variante 1</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-2" role="tab" aria-controls="tabset-2-2" aria-selected="false" href="">Variante 2</a></li></ul>
+<div class="tab-content">
+<div id="tabset-2-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-2-1-tab">
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><a href="Luftqualität_files/figure-html/ts-no2-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-69"><img src="Luftqualität_files/figure-html/ts-no2-1.png" class="img-fluid figure-img" width="864"></a></p>
 </figure>
 </div>
 </div>
 </div>
+</div>
+<div id="tabset-2-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-2-tab">
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><a href="Luftqualität_files/figure-html/ts-no2-bands-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-70"><img src="Luftqualität_files/figure-html/ts-no2-bands-1.png" class="img-fluid figure-img" width="864"></a></p>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<section id="belastungskarte" class="level4">
+<h4 class="anchored" data-anchor-id="belastungskarte">Belastungskarte</h4>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-3-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-1" role="tab" aria-controls="tabset-3-1" aria-selected="true" href="">Karte</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-3-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-2" role="tab" aria-controls="tabset-3-2" aria-selected="false" href="">Modellverifikation</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-3-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-3" role="tab" aria-controls="tabset-3-3" aria-selected="false" href="">Modellverifikation pro Jahr</a></li></ul>
+<div class="tab-content">
+<div id="tabset-3-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-3-1-tab">
+<div class="year-slider" data-start="2025">
+<div class="year-panel" data-year="1990">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-71"><img src="Luftqualität_files/figure-html/slider-map-no2-1.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1991">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-2.png" class="lightbox" data-gallery="quarto-lightbox-gallery-72"><img src="Luftqualität_files/figure-html/slider-map-no2-2.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1992">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-3.png" class="lightbox" data-gallery="quarto-lightbox-gallery-73"><img src="Luftqualität_files/figure-html/slider-map-no2-3.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1993">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-4.png" class="lightbox" data-gallery="quarto-lightbox-gallery-74"><img src="Luftqualität_files/figure-html/slider-map-no2-4.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1994">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-5.png" class="lightbox" data-gallery="quarto-lightbox-gallery-75"><img src="Luftqualität_files/figure-html/slider-map-no2-5.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1995">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-6.png" class="lightbox" data-gallery="quarto-lightbox-gallery-76"><img src="Luftqualität_files/figure-html/slider-map-no2-6.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1996">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-7.png" class="lightbox" data-gallery="quarto-lightbox-gallery-77"><img src="Luftqualität_files/figure-html/slider-map-no2-7.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1997">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-8.png" class="lightbox" data-gallery="quarto-lightbox-gallery-78"><img src="Luftqualität_files/figure-html/slider-map-no2-8.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1998">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-9.png" class="lightbox" data-gallery="quarto-lightbox-gallery-79"><img src="Luftqualität_files/figure-html/slider-map-no2-9.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1999">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-10.png" class="lightbox" data-gallery="quarto-lightbox-gallery-80"><img src="Luftqualität_files/figure-html/slider-map-no2-10.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2000">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-11.png" class="lightbox" data-gallery="quarto-lightbox-gallery-81"><img src="Luftqualität_files/figure-html/slider-map-no2-11.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2001">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-12.png" class="lightbox" data-gallery="quarto-lightbox-gallery-82"><img src="Luftqualität_files/figure-html/slider-map-no2-12.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2002">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-13.png" class="lightbox" data-gallery="quarto-lightbox-gallery-83"><img src="Luftqualität_files/figure-html/slider-map-no2-13.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2003">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-14.png" class="lightbox" data-gallery="quarto-lightbox-gallery-84"><img src="Luftqualität_files/figure-html/slider-map-no2-14.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2004">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-15.png" class="lightbox" data-gallery="quarto-lightbox-gallery-85"><img src="Luftqualität_files/figure-html/slider-map-no2-15.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2005">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-16.png" class="lightbox" data-gallery="quarto-lightbox-gallery-86"><img src="Luftqualität_files/figure-html/slider-map-no2-16.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2006">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-17.png" class="lightbox" data-gallery="quarto-lightbox-gallery-87"><img src="Luftqualität_files/figure-html/slider-map-no2-17.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2007">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-18.png" class="lightbox" data-gallery="quarto-lightbox-gallery-88"><img src="Luftqualität_files/figure-html/slider-map-no2-18.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2008">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-19.png" class="lightbox" data-gallery="quarto-lightbox-gallery-89"><img src="Luftqualität_files/figure-html/slider-map-no2-19.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2009">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-20.png" class="lightbox" data-gallery="quarto-lightbox-gallery-90"><img src="Luftqualität_files/figure-html/slider-map-no2-20.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2010">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-21.png" class="lightbox" data-gallery="quarto-lightbox-gallery-91"><img src="Luftqualität_files/figure-html/slider-map-no2-21.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2011">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-22.png" class="lightbox" data-gallery="quarto-lightbox-gallery-92"><img src="Luftqualität_files/figure-html/slider-map-no2-22.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2012">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-23.png" class="lightbox" data-gallery="quarto-lightbox-gallery-93"><img src="Luftqualität_files/figure-html/slider-map-no2-23.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2013">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-24.png" class="lightbox" data-gallery="quarto-lightbox-gallery-94"><img src="Luftqualität_files/figure-html/slider-map-no2-24.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2014">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-25.png" class="lightbox" data-gallery="quarto-lightbox-gallery-95"><img src="Luftqualität_files/figure-html/slider-map-no2-25.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2015">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-26.png" class="lightbox" data-gallery="quarto-lightbox-gallery-96"><img src="Luftqualität_files/figure-html/slider-map-no2-26.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2016">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-27.png" class="lightbox" data-gallery="quarto-lightbox-gallery-97"><img src="Luftqualität_files/figure-html/slider-map-no2-27.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2017">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-28.png" class="lightbox" data-gallery="quarto-lightbox-gallery-98"><img src="Luftqualität_files/figure-html/slider-map-no2-28.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2018">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-29.png" class="lightbox" data-gallery="quarto-lightbox-gallery-99"><img src="Luftqualität_files/figure-html/slider-map-no2-29.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2019">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-30.png" class="lightbox" data-gallery="quarto-lightbox-gallery-100"><img src="Luftqualität_files/figure-html/slider-map-no2-30.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2020">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-31.png" class="lightbox" data-gallery="quarto-lightbox-gallery-101"><img src="Luftqualität_files/figure-html/slider-map-no2-31.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2021">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-32.png" class="lightbox" data-gallery="quarto-lightbox-gallery-102"><img src="Luftqualität_files/figure-html/slider-map-no2-32.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2022">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-33.png" class="lightbox" data-gallery="quarto-lightbox-gallery-103"><img src="Luftqualität_files/figure-html/slider-map-no2-33.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2023">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-34.png" class="lightbox" data-gallery="quarto-lightbox-gallery-104"><img src="Luftqualität_files/figure-html/slider-map-no2-34.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2024">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-35.png" class="lightbox" data-gallery="quarto-lightbox-gallery-105"><img src="Luftqualität_files/figure-html/slider-map-no2-35.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2025">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-36.png" class="lightbox" data-gallery="quarto-lightbox-gallery-106"><img src="Luftqualität_files/figure-html/slider-map-no2-36.png" class="img-fluid" width="864"></a></p>
+</div>
+</div>
+</div>
+<div id="tabset-3-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-3-2-tab">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-37.png" class="lightbox" data-gallery="quarto-lightbox-gallery-107"><img src="Luftqualität_files/figure-html/slider-map-no2-37.png" class="img-fluid" width="864"></a></p>
+</div>
+<div id="tabset-3-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-3-3-tab">
+<div class="year-slider" data-start="2025">
+<div class="year-panel" data-year="1990">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-38.png" class="lightbox" data-gallery="quarto-lightbox-gallery-108"><img src="Luftqualität_files/figure-html/slider-map-no2-38.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1991">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-39.png" class="lightbox" data-gallery="quarto-lightbox-gallery-109"><img src="Luftqualität_files/figure-html/slider-map-no2-39.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1992">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-40.png" class="lightbox" data-gallery="quarto-lightbox-gallery-110"><img src="Luftqualität_files/figure-html/slider-map-no2-40.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1993">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-41.png" class="lightbox" data-gallery="quarto-lightbox-gallery-111"><img src="Luftqualität_files/figure-html/slider-map-no2-41.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1994">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-42.png" class="lightbox" data-gallery="quarto-lightbox-gallery-112"><img src="Luftqualität_files/figure-html/slider-map-no2-42.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1995">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-43.png" class="lightbox" data-gallery="quarto-lightbox-gallery-113"><img src="Luftqualität_files/figure-html/slider-map-no2-43.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1996">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-44.png" class="lightbox" data-gallery="quarto-lightbox-gallery-114"><img src="Luftqualität_files/figure-html/slider-map-no2-44.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1997">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-45.png" class="lightbox" data-gallery="quarto-lightbox-gallery-115"><img src="Luftqualität_files/figure-html/slider-map-no2-45.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1998">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-46.png" class="lightbox" data-gallery="quarto-lightbox-gallery-116"><img src="Luftqualität_files/figure-html/slider-map-no2-46.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1999">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-47.png" class="lightbox" data-gallery="quarto-lightbox-gallery-117"><img src="Luftqualität_files/figure-html/slider-map-no2-47.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2000">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-48.png" class="lightbox" data-gallery="quarto-lightbox-gallery-118"><img src="Luftqualität_files/figure-html/slider-map-no2-48.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2001">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-49.png" class="lightbox" data-gallery="quarto-lightbox-gallery-119"><img src="Luftqualität_files/figure-html/slider-map-no2-49.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2002">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-50.png" class="lightbox" data-gallery="quarto-lightbox-gallery-120"><img src="Luftqualität_files/figure-html/slider-map-no2-50.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2003">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-51.png" class="lightbox" data-gallery="quarto-lightbox-gallery-121"><img src="Luftqualität_files/figure-html/slider-map-no2-51.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2004">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-52.png" class="lightbox" data-gallery="quarto-lightbox-gallery-122"><img src="Luftqualität_files/figure-html/slider-map-no2-52.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2005">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-53.png" class="lightbox" data-gallery="quarto-lightbox-gallery-123"><img src="Luftqualität_files/figure-html/slider-map-no2-53.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2006">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-54.png" class="lightbox" data-gallery="quarto-lightbox-gallery-124"><img src="Luftqualität_files/figure-html/slider-map-no2-54.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2007">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-55.png" class="lightbox" data-gallery="quarto-lightbox-gallery-125"><img src="Luftqualität_files/figure-html/slider-map-no2-55.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2008">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-56.png" class="lightbox" data-gallery="quarto-lightbox-gallery-126"><img src="Luftqualität_files/figure-html/slider-map-no2-56.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2009">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-57.png" class="lightbox" data-gallery="quarto-lightbox-gallery-127"><img src="Luftqualität_files/figure-html/slider-map-no2-57.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2010">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-58.png" class="lightbox" data-gallery="quarto-lightbox-gallery-128"><img src="Luftqualität_files/figure-html/slider-map-no2-58.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2011">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-59.png" class="lightbox" data-gallery="quarto-lightbox-gallery-129"><img src="Luftqualität_files/figure-html/slider-map-no2-59.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2012">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-60.png" class="lightbox" data-gallery="quarto-lightbox-gallery-130"><img src="Luftqualität_files/figure-html/slider-map-no2-60.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2013">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-61.png" class="lightbox" data-gallery="quarto-lightbox-gallery-131"><img src="Luftqualität_files/figure-html/slider-map-no2-61.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2014">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-62.png" class="lightbox" data-gallery="quarto-lightbox-gallery-132"><img src="Luftqualität_files/figure-html/slider-map-no2-62.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2015">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-63.png" class="lightbox" data-gallery="quarto-lightbox-gallery-133"><img src="Luftqualität_files/figure-html/slider-map-no2-63.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2016">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-64.png" class="lightbox" data-gallery="quarto-lightbox-gallery-134"><img src="Luftqualität_files/figure-html/slider-map-no2-64.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2017">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-65.png" class="lightbox" data-gallery="quarto-lightbox-gallery-135"><img src="Luftqualität_files/figure-html/slider-map-no2-65.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2018">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-66.png" class="lightbox" data-gallery="quarto-lightbox-gallery-136"><img src="Luftqualität_files/figure-html/slider-map-no2-66.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2019">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-67.png" class="lightbox" data-gallery="quarto-lightbox-gallery-137"><img src="Luftqualität_files/figure-html/slider-map-no2-67.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2020">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-68.png" class="lightbox" data-gallery="quarto-lightbox-gallery-138"><img src="Luftqualität_files/figure-html/slider-map-no2-68.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2021">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-69.png" class="lightbox" data-gallery="quarto-lightbox-gallery-139"><img src="Luftqualität_files/figure-html/slider-map-no2-69.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2022">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-70.png" class="lightbox" data-gallery="quarto-lightbox-gallery-140"><img src="Luftqualität_files/figure-html/slider-map-no2-70.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2023">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-71.png" class="lightbox" data-gallery="quarto-lightbox-gallery-141"><img src="Luftqualität_files/figure-html/slider-map-no2-71.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2024">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-72.png" class="lightbox" data-gallery="quarto-lightbox-gallery-142"><img src="Luftqualität_files/figure-html/slider-map-no2-72.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2025">
+<p><a href="Luftqualität_files/figure-html/slider-map-no2-73.png" class="lightbox" data-gallery="quarto-lightbox-gallery-143"><img src="Luftqualität_files/figure-html/slider-map-no2-73.png" class="img-fluid" width="864"></a></p>
+</div>
+</div>
+</div>
+</div>
+</div>
 </section>
-<section id="feinstaub-pm2.5" class="level3 page-columns page-full">
+</section>
+<section id="feinstaub-pm2.5" class="level3">
 <h3 class="anchored" data-anchor-id="feinstaub-pm2.5">Feinstaub PM2.5</h3>
-<div class="cell page-columns page-full">
-<div class="cell-output-display page-columns page-full">
-<div id="fig-ts-pm25" class="quarto-float quarto-figure quarto-figure-center anchored page-columns page-full" width="864">
-<figure class="quarto-float quarto-float-fig figure page-columns page-full">
-<div aria-describedby="fig-ts-pm25-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="Luftqualität_files/figure-html/fig-ts-pm25-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Figure&nbsp;3: "><img src="Luftqualität_files/figure-html/fig-ts-pm25-1.png" id="fig-ts-pm25" class="img-fluid figure-img" width="864"></a>
-</div>
-<figcaption class="quarto-float-caption-margin quarto-float-caption quarto-float-fig quarto-uncaptioned margin-caption" id="fig-ts-pm25-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;3
-</figcaption>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><a href="Luftqualität_files/figure-html/ts-pm25-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-144"><img src="Luftqualität_files/figure-html/ts-pm25-1.png" class="img-fluid figure-img" width="864"></a></p>
 </figure>
 </div>
 </div>
 </div>
+<section id="belastungskarte-1" class="level4">
+<h4 class="anchored" data-anchor-id="belastungskarte-1">Belastungskarte</h4>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-4-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-1" role="tab" aria-controls="tabset-4-1" aria-selected="true" href="">Karte</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-4-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-2" role="tab" aria-controls="tabset-4-2" aria-selected="false" href="">Modellverifikation</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-4-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-3" role="tab" aria-controls="tabset-4-3" aria-selected="false" href="">Modellverifikation pro Jahr</a></li></ul>
+<div class="tab-content">
+<div id="tabset-4-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-4-1-tab">
+<div class="year-slider" data-start="2025">
+<div class="year-panel" data-year="2000">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-145"><img src="Luftqualität_files/figure-html/slider-map-pm25-1.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2001">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-2.png" class="lightbox" data-gallery="quarto-lightbox-gallery-146"><img src="Luftqualität_files/figure-html/slider-map-pm25-2.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2002">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-3.png" class="lightbox" data-gallery="quarto-lightbox-gallery-147"><img src="Luftqualität_files/figure-html/slider-map-pm25-3.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2003">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-4.png" class="lightbox" data-gallery="quarto-lightbox-gallery-148"><img src="Luftqualität_files/figure-html/slider-map-pm25-4.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2004">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-5.png" class="lightbox" data-gallery="quarto-lightbox-gallery-149"><img src="Luftqualität_files/figure-html/slider-map-pm25-5.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2005">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-6.png" class="lightbox" data-gallery="quarto-lightbox-gallery-150"><img src="Luftqualität_files/figure-html/slider-map-pm25-6.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2006">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-7.png" class="lightbox" data-gallery="quarto-lightbox-gallery-151"><img src="Luftqualität_files/figure-html/slider-map-pm25-7.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2007">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-8.png" class="lightbox" data-gallery="quarto-lightbox-gallery-152"><img src="Luftqualität_files/figure-html/slider-map-pm25-8.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2008">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-9.png" class="lightbox" data-gallery="quarto-lightbox-gallery-153"><img src="Luftqualität_files/figure-html/slider-map-pm25-9.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2009">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-10.png" class="lightbox" data-gallery="quarto-lightbox-gallery-154"><img src="Luftqualität_files/figure-html/slider-map-pm25-10.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2010">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-11.png" class="lightbox" data-gallery="quarto-lightbox-gallery-155"><img src="Luftqualität_files/figure-html/slider-map-pm25-11.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2011">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-12.png" class="lightbox" data-gallery="quarto-lightbox-gallery-156"><img src="Luftqualität_files/figure-html/slider-map-pm25-12.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2012">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-13.png" class="lightbox" data-gallery="quarto-lightbox-gallery-157"><img src="Luftqualität_files/figure-html/slider-map-pm25-13.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2013">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-14.png" class="lightbox" data-gallery="quarto-lightbox-gallery-158"><img src="Luftqualität_files/figure-html/slider-map-pm25-14.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2014">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-15.png" class="lightbox" data-gallery="quarto-lightbox-gallery-159"><img src="Luftqualität_files/figure-html/slider-map-pm25-15.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2015">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-16.png" class="lightbox" data-gallery="quarto-lightbox-gallery-160"><img src="Luftqualität_files/figure-html/slider-map-pm25-16.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2016">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-17.png" class="lightbox" data-gallery="quarto-lightbox-gallery-161"><img src="Luftqualität_files/figure-html/slider-map-pm25-17.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2017">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-18.png" class="lightbox" data-gallery="quarto-lightbox-gallery-162"><img src="Luftqualität_files/figure-html/slider-map-pm25-18.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2018">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-19.png" class="lightbox" data-gallery="quarto-lightbox-gallery-163"><img src="Luftqualität_files/figure-html/slider-map-pm25-19.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2019">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-20.png" class="lightbox" data-gallery="quarto-lightbox-gallery-164"><img src="Luftqualität_files/figure-html/slider-map-pm25-20.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2020">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-21.png" class="lightbox" data-gallery="quarto-lightbox-gallery-165"><img src="Luftqualität_files/figure-html/slider-map-pm25-21.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2021">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-22.png" class="lightbox" data-gallery="quarto-lightbox-gallery-166"><img src="Luftqualität_files/figure-html/slider-map-pm25-22.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2022">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-23.png" class="lightbox" data-gallery="quarto-lightbox-gallery-167"><img src="Luftqualität_files/figure-html/slider-map-pm25-23.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2023">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-24.png" class="lightbox" data-gallery="quarto-lightbox-gallery-168"><img src="Luftqualität_files/figure-html/slider-map-pm25-24.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2024">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-25.png" class="lightbox" data-gallery="quarto-lightbox-gallery-169"><img src="Luftqualität_files/figure-html/slider-map-pm25-25.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2025">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-26.png" class="lightbox" data-gallery="quarto-lightbox-gallery-170"><img src="Luftqualität_files/figure-html/slider-map-pm25-26.png" class="img-fluid" width="864"></a></p>
+</div>
+</div>
+</div>
+<div id="tabset-4-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-2-tab">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-27.png" class="lightbox" data-gallery="quarto-lightbox-gallery-171"><img src="Luftqualität_files/figure-html/slider-map-pm25-27.png" class="img-fluid" width="864"></a></p>
+</div>
+<div id="tabset-4-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-3-tab">
+<div class="year-slider" data-start="2025">
+<div class="year-panel" data-year="2000">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-28.png" class="lightbox" data-gallery="quarto-lightbox-gallery-172"><img src="Luftqualität_files/figure-html/slider-map-pm25-28.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2001">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-29.png" class="lightbox" data-gallery="quarto-lightbox-gallery-173"><img src="Luftqualität_files/figure-html/slider-map-pm25-29.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2002">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-30.png" class="lightbox" data-gallery="quarto-lightbox-gallery-174"><img src="Luftqualität_files/figure-html/slider-map-pm25-30.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2008">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-31.png" class="lightbox" data-gallery="quarto-lightbox-gallery-175"><img src="Luftqualität_files/figure-html/slider-map-pm25-31.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2009">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-32.png" class="lightbox" data-gallery="quarto-lightbox-gallery-176"><img src="Luftqualität_files/figure-html/slider-map-pm25-32.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2010">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-33.png" class="lightbox" data-gallery="quarto-lightbox-gallery-177"><img src="Luftqualität_files/figure-html/slider-map-pm25-33.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2011">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-34.png" class="lightbox" data-gallery="quarto-lightbox-gallery-178"><img src="Luftqualität_files/figure-html/slider-map-pm25-34.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2012">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-35.png" class="lightbox" data-gallery="quarto-lightbox-gallery-179"><img src="Luftqualität_files/figure-html/slider-map-pm25-35.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2013">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-36.png" class="lightbox" data-gallery="quarto-lightbox-gallery-180"><img src="Luftqualität_files/figure-html/slider-map-pm25-36.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2014">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-37.png" class="lightbox" data-gallery="quarto-lightbox-gallery-181"><img src="Luftqualität_files/figure-html/slider-map-pm25-37.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2015">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-38.png" class="lightbox" data-gallery="quarto-lightbox-gallery-182"><img src="Luftqualität_files/figure-html/slider-map-pm25-38.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2016">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-39.png" class="lightbox" data-gallery="quarto-lightbox-gallery-183"><img src="Luftqualität_files/figure-html/slider-map-pm25-39.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2017">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-40.png" class="lightbox" data-gallery="quarto-lightbox-gallery-184"><img src="Luftqualität_files/figure-html/slider-map-pm25-40.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2018">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-41.png" class="lightbox" data-gallery="quarto-lightbox-gallery-185"><img src="Luftqualität_files/figure-html/slider-map-pm25-41.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2019">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-42.png" class="lightbox" data-gallery="quarto-lightbox-gallery-186"><img src="Luftqualität_files/figure-html/slider-map-pm25-42.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2020">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-43.png" class="lightbox" data-gallery="quarto-lightbox-gallery-187"><img src="Luftqualität_files/figure-html/slider-map-pm25-43.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2021">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-44.png" class="lightbox" data-gallery="quarto-lightbox-gallery-188"><img src="Luftqualität_files/figure-html/slider-map-pm25-44.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2022">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-45.png" class="lightbox" data-gallery="quarto-lightbox-gallery-189"><img src="Luftqualität_files/figure-html/slider-map-pm25-45.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2023">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-46.png" class="lightbox" data-gallery="quarto-lightbox-gallery-190"><img src="Luftqualität_files/figure-html/slider-map-pm25-46.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2024">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-47.png" class="lightbox" data-gallery="quarto-lightbox-gallery-191"><img src="Luftqualität_files/figure-html/slider-map-pm25-47.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2025">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm25-48.png" class="lightbox" data-gallery="quarto-lightbox-gallery-192"><img src="Luftqualität_files/figure-html/slider-map-pm25-48.png" class="img-fluid" width="864"></a></p>
+</div>
+</div>
+</div>
+</div>
+</div>
 </section>
-<section id="feinstaub-pm10" class="level3 page-columns page-full">
+</section>
+<section id="feinstaub-pm10" class="level3">
 <h3 class="anchored" data-anchor-id="feinstaub-pm10">Feinstaub PM10</h3>
-<div class="cell page-columns page-full">
-<div class="cell-output-display page-columns page-full">
-<div id="fig-ts-pm10" class="quarto-float quarto-figure quarto-figure-center anchored page-columns page-full" width="864">
-<figure class="quarto-float quarto-float-fig figure page-columns page-full">
-<div aria-describedby="fig-ts-pm10-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="Luftqualität_files/figure-html/fig-ts-pm10-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="Figure&nbsp;4: "><img src="Luftqualität_files/figure-html/fig-ts-pm10-1.png" id="fig-ts-pm10" class="img-fluid figure-img" width="864"></a>
-</div>
-<figcaption class="quarto-float-caption-margin quarto-float-caption quarto-float-fig quarto-uncaptioned margin-caption" id="fig-ts-pm10-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;4
-</figcaption>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><a href="Luftqualität_files/figure-html/ts-pm10-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-193"><img src="Luftqualität_files/figure-html/ts-pm10-1.png" class="img-fluid figure-img" width="864"></a></p>
 </figure>
 </div>
 </div>
 </div>
+<section id="belastungskarte-2" class="level4">
+<h4 class="anchored" data-anchor-id="belastungskarte-2">Belastungskarte</h4>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-5-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-5-1" role="tab" aria-controls="tabset-5-1" aria-selected="true" href="">Karte</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-5-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-5-2" role="tab" aria-controls="tabset-5-2" aria-selected="false" href="">Modellverifikation</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-5-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-5-3" role="tab" aria-controls="tabset-5-3" aria-selected="false" href="">Modellverifikation pro Jahr</a></li></ul>
+<div class="tab-content">
+<div id="tabset-5-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-5-1-tab">
+<div class="year-slider" data-start="2025">
+<div class="year-panel" data-year="1998">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-194"><img src="Luftqualität_files/figure-html/slider-map-pm10-1.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1999">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-2.png" class="lightbox" data-gallery="quarto-lightbox-gallery-195"><img src="Luftqualität_files/figure-html/slider-map-pm10-2.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2000">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-3.png" class="lightbox" data-gallery="quarto-lightbox-gallery-196"><img src="Luftqualität_files/figure-html/slider-map-pm10-3.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2001">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-4.png" class="lightbox" data-gallery="quarto-lightbox-gallery-197"><img src="Luftqualität_files/figure-html/slider-map-pm10-4.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2002">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-5.png" class="lightbox" data-gallery="quarto-lightbox-gallery-198"><img src="Luftqualität_files/figure-html/slider-map-pm10-5.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2003">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-6.png" class="lightbox" data-gallery="quarto-lightbox-gallery-199"><img src="Luftqualität_files/figure-html/slider-map-pm10-6.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2004">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-7.png" class="lightbox" data-gallery="quarto-lightbox-gallery-200"><img src="Luftqualität_files/figure-html/slider-map-pm10-7.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2005">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-8.png" class="lightbox" data-gallery="quarto-lightbox-gallery-201"><img src="Luftqualität_files/figure-html/slider-map-pm10-8.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2006">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-9.png" class="lightbox" data-gallery="quarto-lightbox-gallery-202"><img src="Luftqualität_files/figure-html/slider-map-pm10-9.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2007">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-10.png" class="lightbox" data-gallery="quarto-lightbox-gallery-203"><img src="Luftqualität_files/figure-html/slider-map-pm10-10.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2008">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-11.png" class="lightbox" data-gallery="quarto-lightbox-gallery-204"><img src="Luftqualität_files/figure-html/slider-map-pm10-11.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2009">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-12.png" class="lightbox" data-gallery="quarto-lightbox-gallery-205"><img src="Luftqualität_files/figure-html/slider-map-pm10-12.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2010">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-13.png" class="lightbox" data-gallery="quarto-lightbox-gallery-206"><img src="Luftqualität_files/figure-html/slider-map-pm10-13.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2011">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-14.png" class="lightbox" data-gallery="quarto-lightbox-gallery-207"><img src="Luftqualität_files/figure-html/slider-map-pm10-14.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2012">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-15.png" class="lightbox" data-gallery="quarto-lightbox-gallery-208"><img src="Luftqualität_files/figure-html/slider-map-pm10-15.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2013">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-16.png" class="lightbox" data-gallery="quarto-lightbox-gallery-209"><img src="Luftqualität_files/figure-html/slider-map-pm10-16.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2014">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-17.png" class="lightbox" data-gallery="quarto-lightbox-gallery-210"><img src="Luftqualität_files/figure-html/slider-map-pm10-17.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2015">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-18.png" class="lightbox" data-gallery="quarto-lightbox-gallery-211"><img src="Luftqualität_files/figure-html/slider-map-pm10-18.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2016">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-19.png" class="lightbox" data-gallery="quarto-lightbox-gallery-212"><img src="Luftqualität_files/figure-html/slider-map-pm10-19.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2017">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-20.png" class="lightbox" data-gallery="quarto-lightbox-gallery-213"><img src="Luftqualität_files/figure-html/slider-map-pm10-20.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2018">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-21.png" class="lightbox" data-gallery="quarto-lightbox-gallery-214"><img src="Luftqualität_files/figure-html/slider-map-pm10-21.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2019">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-22.png" class="lightbox" data-gallery="quarto-lightbox-gallery-215"><img src="Luftqualität_files/figure-html/slider-map-pm10-22.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2020">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-23.png" class="lightbox" data-gallery="quarto-lightbox-gallery-216"><img src="Luftqualität_files/figure-html/slider-map-pm10-23.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2021">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-24.png" class="lightbox" data-gallery="quarto-lightbox-gallery-217"><img src="Luftqualität_files/figure-html/slider-map-pm10-24.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2022">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-25.png" class="lightbox" data-gallery="quarto-lightbox-gallery-218"><img src="Luftqualität_files/figure-html/slider-map-pm10-25.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2023">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-26.png" class="lightbox" data-gallery="quarto-lightbox-gallery-219"><img src="Luftqualität_files/figure-html/slider-map-pm10-26.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2024">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-27.png" class="lightbox" data-gallery="quarto-lightbox-gallery-220"><img src="Luftqualität_files/figure-html/slider-map-pm10-27.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2025">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-28.png" class="lightbox" data-gallery="quarto-lightbox-gallery-221"><img src="Luftqualität_files/figure-html/slider-map-pm10-28.png" class="img-fluid" width="864"></a></p>
+</div>
+</div>
+</div>
+<div id="tabset-5-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-5-2-tab">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-29.png" class="lightbox" data-gallery="quarto-lightbox-gallery-222"><img src="Luftqualität_files/figure-html/slider-map-pm10-29.png" class="img-fluid" width="864"></a></p>
+</div>
+<div id="tabset-5-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-5-3-tab">
+<div class="year-slider" data-start="2025">
+<div class="year-panel" data-year="1998">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-30.png" class="lightbox" data-gallery="quarto-lightbox-gallery-223"><img src="Luftqualität_files/figure-html/slider-map-pm10-30.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1999">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-31.png" class="lightbox" data-gallery="quarto-lightbox-gallery-224"><img src="Luftqualität_files/figure-html/slider-map-pm10-31.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2000">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-32.png" class="lightbox" data-gallery="quarto-lightbox-gallery-225"><img src="Luftqualität_files/figure-html/slider-map-pm10-32.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2001">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-33.png" class="lightbox" data-gallery="quarto-lightbox-gallery-226"><img src="Luftqualität_files/figure-html/slider-map-pm10-33.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2002">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-34.png" class="lightbox" data-gallery="quarto-lightbox-gallery-227"><img src="Luftqualität_files/figure-html/slider-map-pm10-34.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2003">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-35.png" class="lightbox" data-gallery="quarto-lightbox-gallery-228"><img src="Luftqualität_files/figure-html/slider-map-pm10-35.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2004">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-36.png" class="lightbox" data-gallery="quarto-lightbox-gallery-229"><img src="Luftqualität_files/figure-html/slider-map-pm10-36.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2005">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-37.png" class="lightbox" data-gallery="quarto-lightbox-gallery-230"><img src="Luftqualität_files/figure-html/slider-map-pm10-37.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2006">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-38.png" class="lightbox" data-gallery="quarto-lightbox-gallery-231"><img src="Luftqualität_files/figure-html/slider-map-pm10-38.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2007">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-39.png" class="lightbox" data-gallery="quarto-lightbox-gallery-232"><img src="Luftqualität_files/figure-html/slider-map-pm10-39.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2008">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-40.png" class="lightbox" data-gallery="quarto-lightbox-gallery-233"><img src="Luftqualität_files/figure-html/slider-map-pm10-40.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2009">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-41.png" class="lightbox" data-gallery="quarto-lightbox-gallery-234"><img src="Luftqualität_files/figure-html/slider-map-pm10-41.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2010">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-42.png" class="lightbox" data-gallery="quarto-lightbox-gallery-235"><img src="Luftqualität_files/figure-html/slider-map-pm10-42.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2011">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-43.png" class="lightbox" data-gallery="quarto-lightbox-gallery-236"><img src="Luftqualität_files/figure-html/slider-map-pm10-43.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2012">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-44.png" class="lightbox" data-gallery="quarto-lightbox-gallery-237"><img src="Luftqualität_files/figure-html/slider-map-pm10-44.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2013">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-45.png" class="lightbox" data-gallery="quarto-lightbox-gallery-238"><img src="Luftqualität_files/figure-html/slider-map-pm10-45.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2014">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-46.png" class="lightbox" data-gallery="quarto-lightbox-gallery-239"><img src="Luftqualität_files/figure-html/slider-map-pm10-46.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2015">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-47.png" class="lightbox" data-gallery="quarto-lightbox-gallery-240"><img src="Luftqualität_files/figure-html/slider-map-pm10-47.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2016">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-48.png" class="lightbox" data-gallery="quarto-lightbox-gallery-241"><img src="Luftqualität_files/figure-html/slider-map-pm10-48.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2017">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-49.png" class="lightbox" data-gallery="quarto-lightbox-gallery-242"><img src="Luftqualität_files/figure-html/slider-map-pm10-49.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2018">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-50.png" class="lightbox" data-gallery="quarto-lightbox-gallery-243"><img src="Luftqualität_files/figure-html/slider-map-pm10-50.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2019">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-51.png" class="lightbox" data-gallery="quarto-lightbox-gallery-244"><img src="Luftqualität_files/figure-html/slider-map-pm10-51.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2020">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-52.png" class="lightbox" data-gallery="quarto-lightbox-gallery-245"><img src="Luftqualität_files/figure-html/slider-map-pm10-52.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2021">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-53.png" class="lightbox" data-gallery="quarto-lightbox-gallery-246"><img src="Luftqualität_files/figure-html/slider-map-pm10-53.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2022">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-54.png" class="lightbox" data-gallery="quarto-lightbox-gallery-247"><img src="Luftqualität_files/figure-html/slider-map-pm10-54.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2023">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-55.png" class="lightbox" data-gallery="quarto-lightbox-gallery-248"><img src="Luftqualität_files/figure-html/slider-map-pm10-55.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2024">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-56.png" class="lightbox" data-gallery="quarto-lightbox-gallery-249"><img src="Luftqualität_files/figure-html/slider-map-pm10-56.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2025">
+<p><a href="Luftqualität_files/figure-html/slider-map-pm10-57.png" class="lightbox" data-gallery="quarto-lightbox-gallery-250"><img src="Luftqualität_files/figure-html/slider-map-pm10-57.png" class="img-fluid" width="864"></a></p>
+</div>
+</div>
+</div>
+</div>
+</div>
 </section>
-<section id="russ-im-feinstaub" class="level3 page-columns page-full">
+</section>
+<section id="russ-im-feinstaub" class="level3">
 <h3 class="anchored" data-anchor-id="russ-im-feinstaub">Russ im Feinstaub</h3>
-<div class="cell page-columns page-full">
-<div class="cell-output-display page-columns page-full">
-<div id="fig-ts-ebc" class="quarto-float quarto-figure quarto-figure-center anchored page-columns page-full" width="864">
-<figure class="quarto-float quarto-float-fig figure page-columns page-full">
-<div aria-describedby="fig-ts-ebc-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="Luftqualität_files/figure-html/fig-ts-ebc-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-5" title="Figure&nbsp;5: "><img src="Luftqualität_files/figure-html/fig-ts-ebc-1.png" id="fig-ts-ebc" class="img-fluid figure-img" width="864"></a>
-</div>
-<figcaption class="quarto-float-caption-margin quarto-float-caption quarto-float-fig quarto-uncaptioned margin-caption" id="fig-ts-ebc-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;5
-</figcaption>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><a href="Luftqualität_files/figure-html/ts-ebc-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-251"><img src="Luftqualität_files/figure-html/ts-ebc-1.png" class="img-fluid figure-img" width="864"></a></p>
 </figure>
 </div>
 </div>
 </div>
 </section>
-<section id="ozon" class="level3 page-columns page-full">
+<section id="ozon" class="level3">
 <h3 class="anchored" data-anchor-id="ozon">Ozon</h3>
-<p>Die “typische Spitzenbelastung” entspricht dem höchsten monatlichen 98%-Perzentil der Halbstundenmittelwerte.</p>
-<div class="cell page-columns page-full">
-<div class="cell-output-display page-columns page-full">
-<div id="fig-ts-o3p98" class="quarto-float quarto-figure quarto-figure-center anchored page-columns page-full" width="864">
-<figure class="quarto-float quarto-float-fig figure page-columns page-full">
-<div aria-describedby="fig-ts-o3p98-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="Luftqualität_files/figure-html/fig-ts-o3p98-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-6" title="Figure&nbsp;6: "><img src="Luftqualität_files/figure-html/fig-ts-o3p98-1.png" id="fig-ts-o3p98" class="img-fluid figure-img" width="864"></a>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-8-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-8-1" role="tab" aria-controls="tabset-8-1" aria-selected="true" href="">typische Spitzenbelastung</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-8-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-8-2" role="tab" aria-controls="tabset-8-2" aria-selected="false" href="">mittlere Sommertagbelastung</a></li></ul>
+<div class="tab-content">
+<div id="tabset-8-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-8-1-tab">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-252"><img src="Luftqualität_files/figure-html/tabs-ts-o3-1.png" class="img-fluid" width="864"></a></p>
+<section id="belastungskarte-3" class="level6">
+<h6 class="anchored" data-anchor-id="belastungskarte-3">Belastungskarte</h6>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-6-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-6-1" role="tab" aria-controls="tabset-6-1" aria-selected="true" href="">Karte</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-6-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-6-2" role="tab" aria-controls="tabset-6-2" aria-selected="false" href="">Modellverifikation</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-6-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-6-3" role="tab" aria-controls="tabset-6-3" aria-selected="false" href="">Modellverifikation pro Jahr</a></li></ul>
+<div class="tab-content">
+<div id="tabset-6-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-6-1-tab">
+<div class="year-slider" data-start="2025">
+<div class="year-panel" data-year="1990">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-2.png" class="lightbox" data-gallery="quarto-lightbox-gallery-253"><img src="Luftqualität_files/figure-html/tabs-ts-o3-2.png" class="img-fluid" width="864"></a></p>
 </div>
-<figcaption class="quarto-float-caption-margin quarto-float-caption quarto-float-fig quarto-uncaptioned margin-caption" id="fig-ts-o3p98-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;6
-</figcaption>
-</figure>
+<div class="year-panel" data-year="1991">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-3.png" class="lightbox" data-gallery="quarto-lightbox-gallery-254"><img src="Luftqualität_files/figure-html/tabs-ts-o3-3.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1992">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-4.png" class="lightbox" data-gallery="quarto-lightbox-gallery-255"><img src="Luftqualität_files/figure-html/tabs-ts-o3-4.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1993">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-5.png" class="lightbox" data-gallery="quarto-lightbox-gallery-256"><img src="Luftqualität_files/figure-html/tabs-ts-o3-5.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1994">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-6.png" class="lightbox" data-gallery="quarto-lightbox-gallery-257"><img src="Luftqualität_files/figure-html/tabs-ts-o3-6.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1995">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-7.png" class="lightbox" data-gallery="quarto-lightbox-gallery-258"><img src="Luftqualität_files/figure-html/tabs-ts-o3-7.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1996">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-8.png" class="lightbox" data-gallery="quarto-lightbox-gallery-259"><img src="Luftqualität_files/figure-html/tabs-ts-o3-8.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1997">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-9.png" class="lightbox" data-gallery="quarto-lightbox-gallery-260"><img src="Luftqualität_files/figure-html/tabs-ts-o3-9.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1998">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-10.png" class="lightbox" data-gallery="quarto-lightbox-gallery-261"><img src="Luftqualität_files/figure-html/tabs-ts-o3-10.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1999">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-11.png" class="lightbox" data-gallery="quarto-lightbox-gallery-262"><img src="Luftqualität_files/figure-html/tabs-ts-o3-11.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2000">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-12.png" class="lightbox" data-gallery="quarto-lightbox-gallery-263"><img src="Luftqualität_files/figure-html/tabs-ts-o3-12.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2001">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-13.png" class="lightbox" data-gallery="quarto-lightbox-gallery-264"><img src="Luftqualität_files/figure-html/tabs-ts-o3-13.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2002">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-14.png" class="lightbox" data-gallery="quarto-lightbox-gallery-265"><img src="Luftqualität_files/figure-html/tabs-ts-o3-14.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2003">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-15.png" class="lightbox" data-gallery="quarto-lightbox-gallery-266"><img src="Luftqualität_files/figure-html/tabs-ts-o3-15.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2004">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-16.png" class="lightbox" data-gallery="quarto-lightbox-gallery-267"><img src="Luftqualität_files/figure-html/tabs-ts-o3-16.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2005">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-17.png" class="lightbox" data-gallery="quarto-lightbox-gallery-268"><img src="Luftqualität_files/figure-html/tabs-ts-o3-17.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2006">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-18.png" class="lightbox" data-gallery="quarto-lightbox-gallery-269"><img src="Luftqualität_files/figure-html/tabs-ts-o3-18.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2007">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-19.png" class="lightbox" data-gallery="quarto-lightbox-gallery-270"><img src="Luftqualität_files/figure-html/tabs-ts-o3-19.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2008">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-20.png" class="lightbox" data-gallery="quarto-lightbox-gallery-271"><img src="Luftqualität_files/figure-html/tabs-ts-o3-20.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2009">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-21.png" class="lightbox" data-gallery="quarto-lightbox-gallery-272"><img src="Luftqualität_files/figure-html/tabs-ts-o3-21.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2010">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-22.png" class="lightbox" data-gallery="quarto-lightbox-gallery-273"><img src="Luftqualität_files/figure-html/tabs-ts-o3-22.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2011">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-23.png" class="lightbox" data-gallery="quarto-lightbox-gallery-274"><img src="Luftqualität_files/figure-html/tabs-ts-o3-23.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2012">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-24.png" class="lightbox" data-gallery="quarto-lightbox-gallery-275"><img src="Luftqualität_files/figure-html/tabs-ts-o3-24.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2013">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-25.png" class="lightbox" data-gallery="quarto-lightbox-gallery-276"><img src="Luftqualität_files/figure-html/tabs-ts-o3-25.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2014">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-26.png" class="lightbox" data-gallery="quarto-lightbox-gallery-277"><img src="Luftqualität_files/figure-html/tabs-ts-o3-26.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2015">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-27.png" class="lightbox" data-gallery="quarto-lightbox-gallery-278"><img src="Luftqualität_files/figure-html/tabs-ts-o3-27.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2016">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-28.png" class="lightbox" data-gallery="quarto-lightbox-gallery-279"><img src="Luftqualität_files/figure-html/tabs-ts-o3-28.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2017">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-29.png" class="lightbox" data-gallery="quarto-lightbox-gallery-280"><img src="Luftqualität_files/figure-html/tabs-ts-o3-29.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2018">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-30.png" class="lightbox" data-gallery="quarto-lightbox-gallery-281"><img src="Luftqualität_files/figure-html/tabs-ts-o3-30.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2019">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-31.png" class="lightbox" data-gallery="quarto-lightbox-gallery-282"><img src="Luftqualität_files/figure-html/tabs-ts-o3-31.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2020">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-32.png" class="lightbox" data-gallery="quarto-lightbox-gallery-283"><img src="Luftqualität_files/figure-html/tabs-ts-o3-32.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2021">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-33.png" class="lightbox" data-gallery="quarto-lightbox-gallery-284"><img src="Luftqualität_files/figure-html/tabs-ts-o3-33.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2022">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-34.png" class="lightbox" data-gallery="quarto-lightbox-gallery-285"><img src="Luftqualität_files/figure-html/tabs-ts-o3-34.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2023">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-35.png" class="lightbox" data-gallery="quarto-lightbox-gallery-286"><img src="Luftqualität_files/figure-html/tabs-ts-o3-35.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2024">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-36.png" class="lightbox" data-gallery="quarto-lightbox-gallery-287"><img src="Luftqualität_files/figure-html/tabs-ts-o3-36.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2025">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-37.png" class="lightbox" data-gallery="quarto-lightbox-gallery-288"><img src="Luftqualität_files/figure-html/tabs-ts-o3-37.png" class="img-fluid" width="864"></a></p>
 </div>
 </div>
 </div>
-<p>Die “mittlere Sommertagbelastung” entspricht dem Durchschnitt des maximalen 8-Stunden-Mittelwerts der O3-Konzentration in den sechs aufeinanderfolgenden Monaten mit der höchsten O3-Konzentration im Sechsmonatsdurchschnitt.</p>
-<div class="cell page-columns page-full">
-<div class="cell-output-display page-columns page-full">
-<div id="fig-ts-o3peak" class="quarto-float quarto-figure quarto-figure-center anchored page-columns page-full" width="864">
-<figure class="quarto-float quarto-float-fig figure page-columns page-full">
-<div aria-describedby="fig-ts-o3peak-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="Luftqualität_files/figure-html/fig-ts-o3peak-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-7" title="Figure&nbsp;7: "><img src="Luftqualität_files/figure-html/fig-ts-o3peak-1.png" id="fig-ts-o3peak" class="img-fluid figure-img" width="864"></a>
+<div id="tabset-6-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-6-2-tab">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-38.png" class="lightbox" data-gallery="quarto-lightbox-gallery-289"><img src="Luftqualität_files/figure-html/tabs-ts-o3-38.png" class="img-fluid" width="864"></a></p>
 </div>
-<figcaption class="quarto-float-caption-margin quarto-float-caption quarto-float-fig quarto-uncaptioned margin-caption" id="fig-ts-o3peak-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;7
-</figcaption>
-</figure>
+<div id="tabset-6-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-6-3-tab">
+<div class="year-slider" data-start="2025">
+<div class="year-panel" data-year="1990">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-39.png" class="lightbox" data-gallery="quarto-lightbox-gallery-290"><img src="Luftqualität_files/figure-html/tabs-ts-o3-39.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1991">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-40.png" class="lightbox" data-gallery="quarto-lightbox-gallery-291"><img src="Luftqualität_files/figure-html/tabs-ts-o3-40.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1992">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-41.png" class="lightbox" data-gallery="quarto-lightbox-gallery-292"><img src="Luftqualität_files/figure-html/tabs-ts-o3-41.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1993">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-42.png" class="lightbox" data-gallery="quarto-lightbox-gallery-293"><img src="Luftqualität_files/figure-html/tabs-ts-o3-42.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1994">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-43.png" class="lightbox" data-gallery="quarto-lightbox-gallery-294"><img src="Luftqualität_files/figure-html/tabs-ts-o3-43.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1995">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-44.png" class="lightbox" data-gallery="quarto-lightbox-gallery-295"><img src="Luftqualität_files/figure-html/tabs-ts-o3-44.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1996">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-45.png" class="lightbox" data-gallery="quarto-lightbox-gallery-296"><img src="Luftqualität_files/figure-html/tabs-ts-o3-45.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1997">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-46.png" class="lightbox" data-gallery="quarto-lightbox-gallery-297"><img src="Luftqualität_files/figure-html/tabs-ts-o3-46.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1998">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-47.png" class="lightbox" data-gallery="quarto-lightbox-gallery-298"><img src="Luftqualität_files/figure-html/tabs-ts-o3-47.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1999">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-48.png" class="lightbox" data-gallery="quarto-lightbox-gallery-299"><img src="Luftqualität_files/figure-html/tabs-ts-o3-48.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2000">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-49.png" class="lightbox" data-gallery="quarto-lightbox-gallery-300"><img src="Luftqualität_files/figure-html/tabs-ts-o3-49.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2001">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-50.png" class="lightbox" data-gallery="quarto-lightbox-gallery-301"><img src="Luftqualität_files/figure-html/tabs-ts-o3-50.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2002">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-51.png" class="lightbox" data-gallery="quarto-lightbox-gallery-302"><img src="Luftqualität_files/figure-html/tabs-ts-o3-51.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2003">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-52.png" class="lightbox" data-gallery="quarto-lightbox-gallery-303"><img src="Luftqualität_files/figure-html/tabs-ts-o3-52.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2004">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-53.png" class="lightbox" data-gallery="quarto-lightbox-gallery-304"><img src="Luftqualität_files/figure-html/tabs-ts-o3-53.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2005">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-54.png" class="lightbox" data-gallery="quarto-lightbox-gallery-305"><img src="Luftqualität_files/figure-html/tabs-ts-o3-54.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2006">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-55.png" class="lightbox" data-gallery="quarto-lightbox-gallery-306"><img src="Luftqualität_files/figure-html/tabs-ts-o3-55.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2007">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-56.png" class="lightbox" data-gallery="quarto-lightbox-gallery-307"><img src="Luftqualität_files/figure-html/tabs-ts-o3-56.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2008">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-57.png" class="lightbox" data-gallery="quarto-lightbox-gallery-308"><img src="Luftqualität_files/figure-html/tabs-ts-o3-57.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2009">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-58.png" class="lightbox" data-gallery="quarto-lightbox-gallery-309"><img src="Luftqualität_files/figure-html/tabs-ts-o3-58.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2010">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-59.png" class="lightbox" data-gallery="quarto-lightbox-gallery-310"><img src="Luftqualität_files/figure-html/tabs-ts-o3-59.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2011">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-60.png" class="lightbox" data-gallery="quarto-lightbox-gallery-311"><img src="Luftqualität_files/figure-html/tabs-ts-o3-60.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2012">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-61.png" class="lightbox" data-gallery="quarto-lightbox-gallery-312"><img src="Luftqualität_files/figure-html/tabs-ts-o3-61.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2013">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-62.png" class="lightbox" data-gallery="quarto-lightbox-gallery-313"><img src="Luftqualität_files/figure-html/tabs-ts-o3-62.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2014">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-63.png" class="lightbox" data-gallery="quarto-lightbox-gallery-314"><img src="Luftqualität_files/figure-html/tabs-ts-o3-63.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2015">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-64.png" class="lightbox" data-gallery="quarto-lightbox-gallery-315"><img src="Luftqualität_files/figure-html/tabs-ts-o3-64.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2016">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-65.png" class="lightbox" data-gallery="quarto-lightbox-gallery-316"><img src="Luftqualität_files/figure-html/tabs-ts-o3-65.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2017">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-66.png" class="lightbox" data-gallery="quarto-lightbox-gallery-317"><img src="Luftqualität_files/figure-html/tabs-ts-o3-66.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2018">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-67.png" class="lightbox" data-gallery="quarto-lightbox-gallery-318"><img src="Luftqualität_files/figure-html/tabs-ts-o3-67.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2019">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-68.png" class="lightbox" data-gallery="quarto-lightbox-gallery-319"><img src="Luftqualität_files/figure-html/tabs-ts-o3-68.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2020">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-69.png" class="lightbox" data-gallery="quarto-lightbox-gallery-320"><img src="Luftqualität_files/figure-html/tabs-ts-o3-69.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2021">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-70.png" class="lightbox" data-gallery="quarto-lightbox-gallery-321"><img src="Luftqualität_files/figure-html/tabs-ts-o3-70.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2022">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-71.png" class="lightbox" data-gallery="quarto-lightbox-gallery-322"><img src="Luftqualität_files/figure-html/tabs-ts-o3-71.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2023">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-72.png" class="lightbox" data-gallery="quarto-lightbox-gallery-323"><img src="Luftqualität_files/figure-html/tabs-ts-o3-72.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2024">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-73.png" class="lightbox" data-gallery="quarto-lightbox-gallery-324"><img src="Luftqualität_files/figure-html/tabs-ts-o3-73.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2025">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-74.png" class="lightbox" data-gallery="quarto-lightbox-gallery-325"><img src="Luftqualität_files/figure-html/tabs-ts-o3-74.png" class="img-fluid" width="864"></a></p>
+</div>
+</div>
 </div>
 </div>
 </div>
 </section>
-<section id="stickstoffeintrag-in-empfindliche-ökosysteme" class="level3 page-columns page-full">
+</div>
+<div id="tabset-8-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-8-2-tab">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-75.png" class="lightbox" data-gallery="quarto-lightbox-gallery-326"><img src="Luftqualität_files/figure-html/tabs-ts-o3-75.png" class="img-fluid" width="864"></a></p>
+<section id="belastungskarte-4" class="level6">
+<h6 class="anchored" data-anchor-id="belastungskarte-4">Belastungskarte</h6>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-7-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-7-1" role="tab" aria-controls="tabset-7-1" aria-selected="true" href="">Karte</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-7-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-7-2" role="tab" aria-controls="tabset-7-2" aria-selected="false" href="">Modellverifikation</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-7-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-7-3" role="tab" aria-controls="tabset-7-3" aria-selected="false" href="">Modellverifikation pro Jahr</a></li></ul>
+<div class="tab-content">
+<div id="tabset-7-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-7-1-tab">
+<div class="year-slider" data-start="2025">
+<div class="year-panel" data-year="1990">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-76.png" class="lightbox" data-gallery="quarto-lightbox-gallery-327"><img src="Luftqualität_files/figure-html/tabs-ts-o3-76.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1991">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-77.png" class="lightbox" data-gallery="quarto-lightbox-gallery-328"><img src="Luftqualität_files/figure-html/tabs-ts-o3-77.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1992">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-78.png" class="lightbox" data-gallery="quarto-lightbox-gallery-329"><img src="Luftqualität_files/figure-html/tabs-ts-o3-78.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1993">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-79.png" class="lightbox" data-gallery="quarto-lightbox-gallery-330"><img src="Luftqualität_files/figure-html/tabs-ts-o3-79.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1994">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-80.png" class="lightbox" data-gallery="quarto-lightbox-gallery-331"><img src="Luftqualität_files/figure-html/tabs-ts-o3-80.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1995">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-81.png" class="lightbox" data-gallery="quarto-lightbox-gallery-332"><img src="Luftqualität_files/figure-html/tabs-ts-o3-81.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1996">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-82.png" class="lightbox" data-gallery="quarto-lightbox-gallery-333"><img src="Luftqualität_files/figure-html/tabs-ts-o3-82.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1997">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-83.png" class="lightbox" data-gallery="quarto-lightbox-gallery-334"><img src="Luftqualität_files/figure-html/tabs-ts-o3-83.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1998">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-84.png" class="lightbox" data-gallery="quarto-lightbox-gallery-335"><img src="Luftqualität_files/figure-html/tabs-ts-o3-84.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1999">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-85.png" class="lightbox" data-gallery="quarto-lightbox-gallery-336"><img src="Luftqualität_files/figure-html/tabs-ts-o3-85.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2000">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-86.png" class="lightbox" data-gallery="quarto-lightbox-gallery-337"><img src="Luftqualität_files/figure-html/tabs-ts-o3-86.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2001">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-87.png" class="lightbox" data-gallery="quarto-lightbox-gallery-338"><img src="Luftqualität_files/figure-html/tabs-ts-o3-87.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2002">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-88.png" class="lightbox" data-gallery="quarto-lightbox-gallery-339"><img src="Luftqualität_files/figure-html/tabs-ts-o3-88.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2003">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-89.png" class="lightbox" data-gallery="quarto-lightbox-gallery-340"><img src="Luftqualität_files/figure-html/tabs-ts-o3-89.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2004">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-90.png" class="lightbox" data-gallery="quarto-lightbox-gallery-341"><img src="Luftqualität_files/figure-html/tabs-ts-o3-90.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2005">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-91.png" class="lightbox" data-gallery="quarto-lightbox-gallery-342"><img src="Luftqualität_files/figure-html/tabs-ts-o3-91.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2006">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-92.png" class="lightbox" data-gallery="quarto-lightbox-gallery-343"><img src="Luftqualität_files/figure-html/tabs-ts-o3-92.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2007">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-93.png" class="lightbox" data-gallery="quarto-lightbox-gallery-344"><img src="Luftqualität_files/figure-html/tabs-ts-o3-93.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2008">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-94.png" class="lightbox" data-gallery="quarto-lightbox-gallery-345"><img src="Luftqualität_files/figure-html/tabs-ts-o3-94.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2009">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-95.png" class="lightbox" data-gallery="quarto-lightbox-gallery-346"><img src="Luftqualität_files/figure-html/tabs-ts-o3-95.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2010">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-96.png" class="lightbox" data-gallery="quarto-lightbox-gallery-347"><img src="Luftqualität_files/figure-html/tabs-ts-o3-96.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2011">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-97.png" class="lightbox" data-gallery="quarto-lightbox-gallery-348"><img src="Luftqualität_files/figure-html/tabs-ts-o3-97.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2012">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-98.png" class="lightbox" data-gallery="quarto-lightbox-gallery-349"><img src="Luftqualität_files/figure-html/tabs-ts-o3-98.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2013">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-99.png" class="lightbox" data-gallery="quarto-lightbox-gallery-350"><img src="Luftqualität_files/figure-html/tabs-ts-o3-99.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2014">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-100.png" class="lightbox" data-gallery="quarto-lightbox-gallery-351"><img src="Luftqualität_files/figure-html/tabs-ts-o3-100.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2015">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-101.png" class="lightbox" data-gallery="quarto-lightbox-gallery-352"><img src="Luftqualität_files/figure-html/tabs-ts-o3-101.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2016">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-102.png" class="lightbox" data-gallery="quarto-lightbox-gallery-353"><img src="Luftqualität_files/figure-html/tabs-ts-o3-102.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2017">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-103.png" class="lightbox" data-gallery="quarto-lightbox-gallery-354"><img src="Luftqualität_files/figure-html/tabs-ts-o3-103.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2018">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-104.png" class="lightbox" data-gallery="quarto-lightbox-gallery-355"><img src="Luftqualität_files/figure-html/tabs-ts-o3-104.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2019">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-105.png" class="lightbox" data-gallery="quarto-lightbox-gallery-356"><img src="Luftqualität_files/figure-html/tabs-ts-o3-105.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2020">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-106.png" class="lightbox" data-gallery="quarto-lightbox-gallery-357"><img src="Luftqualität_files/figure-html/tabs-ts-o3-106.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2021">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-107.png" class="lightbox" data-gallery="quarto-lightbox-gallery-358"><img src="Luftqualität_files/figure-html/tabs-ts-o3-107.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2022">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-108.png" class="lightbox" data-gallery="quarto-lightbox-gallery-359"><img src="Luftqualität_files/figure-html/tabs-ts-o3-108.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2023">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-109.png" class="lightbox" data-gallery="quarto-lightbox-gallery-360"><img src="Luftqualität_files/figure-html/tabs-ts-o3-109.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2024">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-110.png" class="lightbox" data-gallery="quarto-lightbox-gallery-361"><img src="Luftqualität_files/figure-html/tabs-ts-o3-110.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2025">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-111.png" class="lightbox" data-gallery="quarto-lightbox-gallery-362"><img src="Luftqualität_files/figure-html/tabs-ts-o3-111.png" class="img-fluid" width="864"></a></p>
+</div>
+</div>
+</div>
+<div id="tabset-7-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-7-2-tab">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-112.png" class="lightbox" data-gallery="quarto-lightbox-gallery-363"><img src="Luftqualität_files/figure-html/tabs-ts-o3-112.png" class="img-fluid" width="864"></a></p>
+</div>
+<div id="tabset-7-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-7-3-tab">
+<div class="year-slider" data-start="2025">
+<div class="year-panel" data-year="1990">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-113.png" class="lightbox" data-gallery="quarto-lightbox-gallery-364"><img src="Luftqualität_files/figure-html/tabs-ts-o3-113.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1991">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-114.png" class="lightbox" data-gallery="quarto-lightbox-gallery-365"><img src="Luftqualität_files/figure-html/tabs-ts-o3-114.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1992">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-115.png" class="lightbox" data-gallery="quarto-lightbox-gallery-366"><img src="Luftqualität_files/figure-html/tabs-ts-o3-115.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1993">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-116.png" class="lightbox" data-gallery="quarto-lightbox-gallery-367"><img src="Luftqualität_files/figure-html/tabs-ts-o3-116.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1994">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-117.png" class="lightbox" data-gallery="quarto-lightbox-gallery-368"><img src="Luftqualität_files/figure-html/tabs-ts-o3-117.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1995">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-118.png" class="lightbox" data-gallery="quarto-lightbox-gallery-369"><img src="Luftqualität_files/figure-html/tabs-ts-o3-118.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1996">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-119.png" class="lightbox" data-gallery="quarto-lightbox-gallery-370"><img src="Luftqualität_files/figure-html/tabs-ts-o3-119.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1997">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-120.png" class="lightbox" data-gallery="quarto-lightbox-gallery-371"><img src="Luftqualität_files/figure-html/tabs-ts-o3-120.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1998">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-121.png" class="lightbox" data-gallery="quarto-lightbox-gallery-372"><img src="Luftqualität_files/figure-html/tabs-ts-o3-121.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="1999">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-122.png" class="lightbox" data-gallery="quarto-lightbox-gallery-373"><img src="Luftqualität_files/figure-html/tabs-ts-o3-122.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2000">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-123.png" class="lightbox" data-gallery="quarto-lightbox-gallery-374"><img src="Luftqualität_files/figure-html/tabs-ts-o3-123.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2001">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-124.png" class="lightbox" data-gallery="quarto-lightbox-gallery-375"><img src="Luftqualität_files/figure-html/tabs-ts-o3-124.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2002">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-125.png" class="lightbox" data-gallery="quarto-lightbox-gallery-376"><img src="Luftqualität_files/figure-html/tabs-ts-o3-125.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2003">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-126.png" class="lightbox" data-gallery="quarto-lightbox-gallery-377"><img src="Luftqualität_files/figure-html/tabs-ts-o3-126.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2004">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-127.png" class="lightbox" data-gallery="quarto-lightbox-gallery-378"><img src="Luftqualität_files/figure-html/tabs-ts-o3-127.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2005">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-128.png" class="lightbox" data-gallery="quarto-lightbox-gallery-379"><img src="Luftqualität_files/figure-html/tabs-ts-o3-128.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2006">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-129.png" class="lightbox" data-gallery="quarto-lightbox-gallery-380"><img src="Luftqualität_files/figure-html/tabs-ts-o3-129.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2007">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-130.png" class="lightbox" data-gallery="quarto-lightbox-gallery-381"><img src="Luftqualität_files/figure-html/tabs-ts-o3-130.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2008">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-131.png" class="lightbox" data-gallery="quarto-lightbox-gallery-382"><img src="Luftqualität_files/figure-html/tabs-ts-o3-131.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2009">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-132.png" class="lightbox" data-gallery="quarto-lightbox-gallery-383"><img src="Luftqualität_files/figure-html/tabs-ts-o3-132.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2010">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-133.png" class="lightbox" data-gallery="quarto-lightbox-gallery-384"><img src="Luftqualität_files/figure-html/tabs-ts-o3-133.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2011">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-134.png" class="lightbox" data-gallery="quarto-lightbox-gallery-385"><img src="Luftqualität_files/figure-html/tabs-ts-o3-134.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2012">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-135.png" class="lightbox" data-gallery="quarto-lightbox-gallery-386"><img src="Luftqualität_files/figure-html/tabs-ts-o3-135.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2013">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-136.png" class="lightbox" data-gallery="quarto-lightbox-gallery-387"><img src="Luftqualität_files/figure-html/tabs-ts-o3-136.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2014">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-137.png" class="lightbox" data-gallery="quarto-lightbox-gallery-388"><img src="Luftqualität_files/figure-html/tabs-ts-o3-137.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2015">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-138.png" class="lightbox" data-gallery="quarto-lightbox-gallery-389"><img src="Luftqualität_files/figure-html/tabs-ts-o3-138.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2016">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-139.png" class="lightbox" data-gallery="quarto-lightbox-gallery-390"><img src="Luftqualität_files/figure-html/tabs-ts-o3-139.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2017">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-140.png" class="lightbox" data-gallery="quarto-lightbox-gallery-391"><img src="Luftqualität_files/figure-html/tabs-ts-o3-140.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2018">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-141.png" class="lightbox" data-gallery="quarto-lightbox-gallery-392"><img src="Luftqualität_files/figure-html/tabs-ts-o3-141.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2019">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-142.png" class="lightbox" data-gallery="quarto-lightbox-gallery-393"><img src="Luftqualität_files/figure-html/tabs-ts-o3-142.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2020">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-143.png" class="lightbox" data-gallery="quarto-lightbox-gallery-394"><img src="Luftqualität_files/figure-html/tabs-ts-o3-143.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2021">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-144.png" class="lightbox" data-gallery="quarto-lightbox-gallery-395"><img src="Luftqualität_files/figure-html/tabs-ts-o3-144.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2022">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-145.png" class="lightbox" data-gallery="quarto-lightbox-gallery-396"><img src="Luftqualität_files/figure-html/tabs-ts-o3-145.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2023">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-146.png" class="lightbox" data-gallery="quarto-lightbox-gallery-397"><img src="Luftqualität_files/figure-html/tabs-ts-o3-146.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2024">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-147.png" class="lightbox" data-gallery="quarto-lightbox-gallery-398"><img src="Luftqualität_files/figure-html/tabs-ts-o3-147.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2025">
+<p><a href="Luftqualität_files/figure-html/tabs-ts-o3-148.png" class="lightbox" data-gallery="quarto-lightbox-gallery-399"><img src="Luftqualität_files/figure-html/tabs-ts-o3-148.png" class="img-fluid" width="864"></a></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>
+<p>Die “typische Spitzenbelastung” entspricht dem höchsten monatlichen 98%-Perzentil der Halbstundenmittelwerte.</p>
+<p>Die “mittlere Sommertagbelastung” entspricht dem Durchschnitt des maximalen 8-Stunden-Mittelwerts der O3-Konzentration in den sechs aufeinanderfolgenden Monaten mit der höchsten O3-Konzentration im Sechsmonatsdurchschnitt.</p>
+</section>
+<section id="stickstoffeintrag-in-empfindliche-ökosysteme" class="level3">
 <h3 class="anchored" data-anchor-id="stickstoffeintrag-in-empfindliche-ökosysteme">Stickstoffeintrag in empfindliche Ökosysteme</h3>
-<div class="cell page-columns page-full">
-<div class="cell-output-display page-columns page-full">
-<div id="fig-ts-ndep-bachtel" class="quarto-float quarto-figure quarto-figure-center anchored page-columns page-full" width="864">
-<figure class="quarto-float quarto-float-fig figure page-columns page-full">
-<div aria-describedby="fig-ts-ndep-bachtel-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="Luftqualität_files/figure-html/fig-ts-ndep-bachtel-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-8" title="Figure&nbsp;8: "><img src="Luftqualität_files/figure-html/fig-ts-ndep-bachtel-1.png" id="fig-ts-ndep-bachtel" class="img-fluid figure-img" width="864"></a>
+<section id="zeitreihen-absolut" class="level4">
+<h4 class="anchored" data-anchor-id="zeitreihen-absolut">Zeitreihen absolut</h4>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-9-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-9-1" role="tab" aria-controls="tabset-9-1" aria-selected="true" href="">Messreihe Bachtel seit 2001</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-9-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-9-2" role="tab" aria-controls="tabset-9-2" aria-selected="false" href="">alle seit 2019</a></li></ul>
+<div class="tab-content">
+<div id="tabset-9-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-9-1-tab">
+<p><a href="Luftqualität_files/figure-html/tabs-ndep-sites-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-400"><img src="Luftqualität_files/figure-html/tabs-ndep-sites-1.png" class="img-fluid" width="864"></a></p>
 </div>
-<figcaption class="quarto-float-caption-margin quarto-float-caption quarto-float-fig quarto-uncaptioned margin-caption" id="fig-ts-ndep-bachtel-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;8
-</figcaption>
-</figure>
-</div>
-</div>
-</div>
-<div class="cell page-columns page-full">
-<div class="cell-output-display page-columns page-full">
-<div id="fig-ts-ndep-all" class="quarto-float quarto-figure quarto-figure-center anchored page-columns page-full" width="864">
-<figure class="quarto-float quarto-float-fig figure page-columns page-full">
-<div aria-describedby="fig-ts-ndep-all-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="Luftqualität_files/figure-html/fig-ts-ndep-all-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-9" title="Figure&nbsp;9: "><img src="Luftqualität_files/figure-html/fig-ts-ndep-all-1.png" id="fig-ts-ndep-all" class="img-fluid figure-img" width="864"></a>
-</div>
-<figcaption class="quarto-float-caption-margin quarto-float-caption quarto-float-fig quarto-uncaptioned margin-caption" id="fig-ts-ndep-all-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;9
-</figcaption>
-</figure>
+<div id="tabset-9-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-9-2-tab">
+<p><a href="Luftqualität_files/figure-html/tabs-ndep-sites-2.png" class="lightbox" data-gallery="quarto-lightbox-gallery-401"><img src="Luftqualität_files/figure-html/tabs-ndep-sites-2.png" class="img-fluid" width="864"></a></p>
 </div>
 </div>
 </div>
-<div class="cell page-columns page-full">
-<div class="cell-output-display page-columns page-full">
-<div id="fig-ts-ndep-all-cln" class="quarto-float quarto-figure quarto-figure-center anchored page-columns page-full" width="864">
-<figure class="quarto-float quarto-float-fig figure page-columns page-full">
-<div aria-describedby="fig-ts-ndep-all-cln-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="Luftqualität_files/figure-html/fig-ts-ndep-all-cln-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-10" title="Figure&nbsp;10: "><img src="Luftqualität_files/figure-html/fig-ts-ndep-all-cln-1.png" id="fig-ts-ndep-all-cln" class="img-fluid figure-img" width="864"></a>
+</section>
+<section id="zeitreihen-vs.-kritische-eintragsraten" class="level4">
+<h4 class="anchored" data-anchor-id="zeitreihen-vs.-kritische-eintragsraten">Zeitreihen vs.&nbsp;kritische Eintragsraten</h4>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-10-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-10-1" role="tab" aria-controls="tabset-10-1" aria-selected="true" href="">absolut</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-10-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-10-2" role="tab" aria-controls="tabset-10-2" aria-selected="false" href="">relativ</a></li></ul>
+<div class="tab-content">
+<div id="tabset-10-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-10-1-tab">
+<p><a href="Luftqualität_files/figure-html/tabs-ndep-cln-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-402"><img src="Luftqualität_files/figure-html/tabs-ndep-cln-1.png" class="img-fluid" width="864"></a></p>
 </div>
-<figcaption class="quarto-float-caption-margin quarto-float-caption quarto-float-fig quarto-uncaptioned margin-caption" id="fig-ts-ndep-all-cln-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;10
-</figcaption>
-</figure>
+<div id="tabset-10-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-10-2-tab">
+<p><a href="Luftqualität_files/figure-html/tabs-ndep-cln-2.png" class="lightbox" data-gallery="quarto-lightbox-gallery-403"><img src="Luftqualität_files/figure-html/tabs-ndep-cln-2.png" class="img-fluid" width="864"></a></p>
 </div>
+</div>
+</div>
+</section>
+<section id="karte-der-überschreitung-der-kritischen-eintragsraten" class="level4">
+<h4 class="anchored" data-anchor-id="karte-der-überschreitung-der-kritischen-eintragsraten">Karte der Überschreitung der kritischen Eintragsraten</h4>
+<div class="year-slider" data-start="2020">
+<div class="year-panel" data-year="1990">
+<p><a href="Luftqualität_files/figure-html/slider-map-ndep-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-404"><img src="Luftqualität_files/figure-html/slider-map-ndep-1.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2000">
+<p><a href="Luftqualität_files/figure-html/slider-map-ndep-2.png" class="lightbox" data-gallery="quarto-lightbox-gallery-405"><img src="Luftqualität_files/figure-html/slider-map-ndep-2.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2005">
+<p><a href="Luftqualität_files/figure-html/slider-map-ndep-3.png" class="lightbox" data-gallery="quarto-lightbox-gallery-406"><img src="Luftqualität_files/figure-html/slider-map-ndep-3.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2010">
+<p><a href="Luftqualität_files/figure-html/slider-map-ndep-4.png" class="lightbox" data-gallery="quarto-lightbox-gallery-407"><img src="Luftqualität_files/figure-html/slider-map-ndep-4.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2015">
+<p><a href="Luftqualität_files/figure-html/slider-map-ndep-5.png" class="lightbox" data-gallery="quarto-lightbox-gallery-408"><img src="Luftqualität_files/figure-html/slider-map-ndep-5.png" class="img-fluid" width="864"></a></p>
+</div>
+<div class="year-panel" data-year="2020">
+<p><a href="Luftqualität_files/figure-html/slider-map-ndep-6.png" class="lightbox" data-gallery="quarto-lightbox-gallery-409"><img src="Luftqualität_files/figure-html/slider-map-ndep-6.png" class="img-fluid" width="864"></a></p>
 </div>
 </div>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->
+<!-- Year slider for the plots per year (R/plot.R: print_year_slider()), included after the body of every page.
+     Each .year-slider holds one .year-panel per year; the script puts a range input below them, with the
+     first year on the left, the last on the right and the chosen year below the slider thumb, and shows
+     only the chosen panel. The slider is linear in time: it runs in steps of one year and snaps to the
+     nearest year with a panel, which a small tick marks (1990, 2000, 2010–2025 leave gaps of ten years).
+     A label of several years ("2023–2025") is placed at its last year. Without JavaScript all panels stay
+     visible. -->
+<script>
+document.querySelectorAll(".year-slider").forEach(function (slider) {
+  var panels = Array.prototype.slice.call(slider.querySelectorAll(":scope > .year-panel"));
+  if (panels.length < 2) return;
+  var years = panels.map(function (panel) { return panel.dataset.year; });
+  var start = years.indexOf(slider.dataset.start);
+  if (start < 0) start = years.length - 1;
+  // position of each panel on the time axis: its (last) year
+  var positions = years.map(function (year) { return Number(year.match(/[0-9]{4}$/)[0]); });
+  var first_position = positions[0];
+  var range = positions[positions.length - 1] - first_position;
+
+  var control = document.createElement("div");
+  control.className = "year-slider-control";
+  var first = document.createElement("span");
+  first.className = "year-slider-end";
+  first.textContent = years[0];
+  var last = document.createElement("span");
+  last.className = "year-slider-end";
+  last.textContent = years[years.length - 1];
+
+  var track = document.createElement("div");
+  track.className = "year-slider-track";
+  var input = document.createElement("input");
+  input.type = "range";
+  input.min = first_position;
+  input.max = positions[positions.length - 1];
+  input.step = 1;
+  input.value = positions[start];
+  input.setAttribute("aria-label", "Jahr");
+  var bubble = document.createElement("output");
+  bubble.className = "year-slider-bubble";
+  var ticks = document.createElement("div");
+  ticks.className = "year-slider-ticks";
+  var tick_marks = positions.map(function () {
+    var tick = document.createElement("span");
+    tick.className = "year-slider-tick";
+    ticks.appendChild(tick);
+    return tick;
+  });
+
+  // the panel nearest to a position on the slider
+  function nearest(position) {
+    var best = 0;
+    positions.forEach(function (p, i) {
+      if (Math.abs(p - position) < Math.abs(positions[best] - position)) best = i;
+    });
+    return best;
+  }
+
+  // the thumb travels between its own half widths, so bubble and ticks follow it the same way
+  function offset(position) {
+    var thumb = 16;
+    var share = range > 0 ? (position - first_position) / range : 0;
+    return (thumb / 2 + share * (input.offsetWidth - thumb)) + "px";
+  }
+
+  var current = start;
+  function show(index) {
+    current = index;
+    panels.forEach(function (panel, i) { panel.hidden = i !== index; });
+    input.value = positions[index];
+    bubble.textContent = years[index];
+    input.setAttribute("aria-valuetext", years[index]);
+    bubble.style.left = offset(positions[index]);
+    ticks.style.top = (input.offsetTop + input.offsetHeight) + "px";
+    tick_marks.forEach(function (tick, i) { tick.style.left = offset(positions[i]); });
+  }
+
+  input.addEventListener("input", function () { show(nearest(Number(input.value))); });
+  // arrow keys step from panel to panel; a step of one year would snap back inside a gap
+  input.addEventListener("keydown", function (event) {
+    var step = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1 }[event.key];
+    if (!step) return;
+    event.preventDefault();
+    show(Math.min(Math.max(current + step, 0), panels.length - 1));
+  });
+  // place bubble and ticks again whenever the slider changes its width: also when a hidden tab with the slider
+  // is shown (a hidden slider has no width, so everything sat at its left end)
+  new ResizeObserver(function () { show(current); }).observe(input);
+
+  track.appendChild(bubble);
+  track.appendChild(input);
+  track.appendChild(ticks);
+  control.appendChild(first);
+  control.appendChild(track);
+  control.appendChild(last);
+  slider.appendChild(control);
+  show(start);
+});
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
-window.document.addEventListener("DOMContentLoaded", function (event) {
-  const toggleBodyColorMode = (bsSheetEl) => {
-    const mode = bsSheetEl.getAttribute("data-mode");
-    const bodyEl = window.document.querySelector("body");
-    if (mode === "dark") {
-      bodyEl.classList.add("quarto-dark");
-      bodyEl.classList.remove("quarto-light");
-    } else {
-      bodyEl.classList.add("quarto-light");
-      bodyEl.classList.remove("quarto-dark");
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
     }
-  }
-  const toggleBodyColorPrimary = () => {
-    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
-    if (bsSheetEl) {
-      toggleBodyColorMode(bsSheetEl);
-    }
-  }
-  toggleBodyColorPrimary();  
-  const disableStylesheet = (stylesheets) => {
-    for (let i=0; i < stylesheets.length; i++) {
-      const stylesheet = stylesheets[i];
-      stylesheet.rel = 'prefetch';
-    }
-  }
-  const enableStylesheet = (stylesheets) => {
-    for (let i=0; i < stylesheets.length; i++) {
-      const stylesheet = stylesheets[i];
-      stylesheet.rel = 'stylesheet';
-    }
-  }
-  const manageTransitions = (selector, allowTransitions) => {
-    const els = window.document.querySelectorAll(selector);
-    for (let i=0; i < els.length; i++) {
-      const el = els[i];
-      if (allowTransitions) {
-        el.classList.remove('notransition');
-      } else {
-        el.classList.add('notransition');
-      }
-    }
-  }
-  const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
-    const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
-    const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
-    let newTheme = '';
-    if(darkModeDefault) {
-      newTheme = isAlternate ? baseTheme : alternateTheme;
-    } else {
-      newTheme = isAlternate ? alternateTheme : baseTheme;
-    }
-    const changeGiscusTheme = () => {
-      // From: https://github.com/giscus/giscus/issues/336
-      const sendMessage = (message) => {
-        const iframe = document.querySelector('iframe.giscus-frame');
-        if (!iframe) return;
-        iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
-      }
-      sendMessage({
-        setConfig: {
-          theme: newTheme
-        }
-      });
-    }
-    const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
-    if (isGiscussLoaded) {
-      changeGiscusTheme();
-    }
-  }
-  const toggleColorMode = (alternate) => {
-    // Switch the stylesheets
-    const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
-    manageTransitions('#quarto-margin-sidebar .nav-link', false);
-    if (alternate) {
-      enableStylesheet(alternateStylesheets);
-      for (const sheetNode of alternateStylesheets) {
-        if (sheetNode.id === "quarto-bootstrap") {
-          toggleBodyColorMode(sheetNode);
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
         }
       }
-    } else {
-      disableStylesheet(alternateStylesheets);
-      toggleBodyColorPrimary();
-    }
-    manageTransitions('#quarto-margin-sidebar .nav-link', true);
-    // Switch the toggles
-    const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
-    for (let i=0; i < toggles.length; i++) {
-      const toggle = toggles[i];
-      if (toggle) {
-        if (alternate) {
-          toggle.classList.add("alternate");     
-        } else {
-          toggle.classList.remove("alternate");
-        }
-      }
-    }
-    // Hack to workaround the fact that safari doesn't
-    // properly recolor the scrollbar when toggling (#1455)
-    if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
-      manageTransitions("body", false);
-      window.scrollTo(0, 1);
-      setTimeout(() => {
-        window.scrollTo(0, 0);
-        manageTransitions("body", true);
-      }, 40);  
-    }
-  }
-  const isFileUrl = () => { 
-    return window.location.protocol === 'file:';
-  }
-  const hasAlternateSentinel = () => {  
-    let styleSentinel = getColorSchemeSentinel();
-    if (styleSentinel !== null) {
-      return styleSentinel === "alternate";
-    } else {
       return false;
     }
-  }
-  const setStyleSentinel = (alternate) => {
-    const value = alternate ? "alternate" : "default";
-    if (!isFileUrl()) {
-      window.localStorage.setItem("quarto-color-scheme", value);
-    } else {
-      localAlternateSentinel = value;
-    }
-  }
-  const getColorSchemeSentinel = () => {
-    if (!isFileUrl()) {
-      const storageValue = window.localStorage.getItem("quarto-color-scheme");
-      return storageValue != null ? storageValue : localAlternateSentinel;
-    } else {
-      return localAlternateSentinel;
-    }
-  }
-  const darkModeDefault = false;
-  let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
-  // Dark / light mode switch
-  window.quartoToggleColorScheme = () => {
-    // Read the current dark / light value 
-    let toAlternate = !hasAlternateSentinel();
-    toggleColorMode(toAlternate);
-    setStyleSentinel(toAlternate);
-    toggleGiscusIfUsed(toAlternate, darkModeDefault);
-  };
-  // Ensure there is a toggle, if there isn't float one in the top right
-  if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
-    const a = window.document.createElement('a');
-    a.classList.add('top-right');
-    a.classList.add('quarto-color-scheme-toggle');
-    a.href = "";
-    a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
-    const i = window.document.createElement("i");
-    i.classList.add('bi');
-    a.appendChild(i);
-    window.document.body.appendChild(a);
-  }
-  // Switch to dark mode if need be
-  if (hasAlternateSentinel()) {
-    toggleColorMode(true);
-  } else {
-    toggleColorMode(false);
-  }
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
-  const isCodeAnnotation = (el) => {
-    for (const clz of el.classList) {
-      if (clz.startsWith('code-annotation-')) {                     
-        return true;
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Kopiert");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Kopiert");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
       }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
     }
-    return false;
-  }
-  const onCopySuccess = function(e) {
-    // button target
-    const button = e.trigger;
-    // don't keep focus
-    button.blur();
-    // flash "checked"
-    button.classList.add('code-copy-button-checked');
-    var currentTitle = button.getAttribute("title");
-    button.setAttribute("title", "Copied!");
-    let tooltip;
-    if (window.bootstrap) {
-      button.setAttribute("data-bs-toggle", "tooltip");
-      button.setAttribute("data-bs-placement", "left");
-      button.setAttribute("data-bs-title", "Copied!");
-      tooltip = new bootstrap.Tooltip(button, 
-        { trigger: "manual", 
-          customClass: "code-copy-button-tooltip",
-          offset: [0, -8]});
-      tooltip.show();    
-    }
-    setTimeout(function() {
-      if (tooltip) {
-        tooltip.hide();
-        button.removeAttribute("data-bs-title");
-        button.removeAttribute("data-bs-toggle");
-        button.removeAttribute("data-bs-placement");
-      }
-      button.setAttribute("title", currentTitle);
-      button.classList.remove('code-copy-button-checked');
-    }, 1000);
-    // clear code selection
-    e.clearSelection();
-  }
-  const getTextToCopy = function(trigger) {
-      const codeEl = trigger.previousElementSibling.cloneNode(true);
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
       for (const childEl of codeEl.children) {
         if (isCodeAnnotation(childEl)) {
           childEl.remove();
         }
       }
       return codeEl.innerText;
-  }
-  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
-    text: getTextToCopy
-  });
-  clipboard.on('success', onCopySuccess);
-  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
-    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
-      text: getTextToCopy,
-      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
     });
-    clipboardModal.on('success', onCopySuccess);
-  }
-    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
-    var mailtoRegex = new RegExp(/^mailto:/);
-      var filterRegex = new RegExp('/' + window.location.host + '/');
-    var isInternal = (href) => {
-        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
     }
-    // Inspect non-navigation links and adorn them if external
- 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
-    for (var i=0; i<links.length; i++) {
-      const link = links[i];
-      if (!isInternal(link.href)) {
-        // undo the damage that might have been done by quarto-nav.js in the case of
-        // links that we want to consider external
-        if (link.dataset.originalHref !== undefined) {
-          link.href = link.dataset.originalHref;
-        }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
-    }
-  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
-    const config = {
-      allowHTML: true,
-      maxWidth: 500,
-      delay: 100,
-      arrow: false,
-      appendTo: function(el) {
-          return el.parentElement;
-      },
-      interactive: true,
-      interactiveBorder: 10,
-      theme: 'quarto',
-      placement: 'bottom-start',
-    };
-    if (contentFn) {
-      config.content = contentFn;
-    }
-    if (onTriggerFn) {
-      config.onTrigger = onTriggerFn;
-    }
-    if (onUntriggerFn) {
-      config.onUntrigger = onUntriggerFn;
-    }
-    window.tippy(el, config); 
-  }
-  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
-  for (var i=0; i<noterefs.length; i++) {
-    const ref = noterefs[i];
-    tippyHover(ref, function() {
-      // use id or data attribute instead here
-      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
-      try { href = new URL(href).hash; } catch {}
-      const id = href.replace(/^#\/?/, "");
-      const note = window.document.getElementById(id);
-      if (note) {
-        return note.innerHTML;
-      } else {
-        return "";
-      }
-    });
-  }
-  const xrefs = window.document.querySelectorAll('a.quarto-xref');
-  const processXRef = (id, note) => {
-    // Strip column container classes
-    const stripColumnClz = (el) => {
-      el.classList.remove("page-full", "page-columns");
-      if (el.children) {
-        for (const child of el.children) {
-          stripColumnClz(child);
-        }
-      }
-    }
-    stripColumnClz(note)
-    if (id === null || id.startsWith('sec-')) {
-      // Special case sections, only their first couple elements
-      const container = document.createElement("div");
-      if (note.children && note.children.length > 2) {
-        container.appendChild(note.children[0].cloneNode(true));
-        for (let i = 1; i < note.children.length; i++) {
-          const child = note.children[i];
-          if (child.tagName === "P" && child.innerText === "") {
-            continue;
-          } else {
-            container.appendChild(child.cloneNode(true));
-            break;
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
           }
         }
-        if (window.Quarto?.typesetMath) {
-          window.Quarto.typesetMath(container);
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
         }
-        return container.innerHTML
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
       } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
         if (window.Quarto?.typesetMath) {
           window.Quarto.typesetMath(note);
         }
-        return note.innerHTML;
-      }
-    } else {
-      // Remove any anchor links if they are present
-      const anchorLink = note.querySelector('a.anchorjs-link');
-      if (anchorLink) {
-        anchorLink.remove();
-      }
-      if (window.Quarto?.typesetMath) {
-        window.Quarto.typesetMath(note);
-      }
-      if (note.classList.contains("callout")) {
-        return note.outerHTML;
-      } else {
-        return note.innerHTML;
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
       }
     }
-  }
-  for (var i=0; i<xrefs.length; i++) {
-    const xref = xrefs[i];
-    tippyHover(xref, undefined, function(instance) {
-      instance.disable();
-      let url = xref.getAttribute('href');
-      let hash = undefined; 
-      if (url.startsWith('#')) {
-        hash = url;
-      } else {
-        try { hash = new URL(url).hash; } catch {}
-      }
-      if (hash) {
-        const id = hash.replace(/^#\/?/, "");
-        const note = window.document.getElementById(id);
-        if (note !== null) {
-          try {
-            const html = processXRef(id, note.cloneNode(true));
-            instance.setContent(html);
-          } finally {
-            instance.enable();
-            instance.show();
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
           }
         } else {
-          // See if we can fetch this
-          fetch(url.split('#')[0])
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
           .then(res => res.text())
           .then(html => {
             const parser = new DOMParser();
             const htmlDoc = parser.parseFromString(html, "text/html");
-            const note = htmlDoc.getElementById(id);
+            const note = htmlDoc.querySelector('main.content');
             if (note !== null) {
-              const html = processXRef(id, note);
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
               instance.setContent(html);
             } 
           }).finally(() => {
@@ -723,185 +2116,161 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
             instance.show();
           });
         }
-      } else {
-        // See if we can fetch a full url (with no hash to target)
-        // This is a special case and we should probably do some content thinning / targeting
-        fetch(url)
-        .then(res => res.text())
-        .then(html => {
-          const parser = new DOMParser();
-          const htmlDoc = parser.parseFromString(html, "text/html");
-          const note = htmlDoc.querySelector('main.content');
-          if (note !== null) {
-            // This should only happen for chapter cross references
-            // (since there is no id in the URL)
-            // remove the first header
-            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
-              note.children[0].remove();
-            }
-            const html = processXRef(null, note);
-            instance.setContent(html);
-          } 
-        }).finally(() => {
-          instance.enable();
-          instance.show();
-        });
-      }
-    }, function(instance) {
-    });
-  }
-      let selectedAnnoteEl;
-      const selectorForAnnotation = ( cell, annotation) => {
-        let cellAttr = 'data-code-cell="' + cell + '"';
-        let lineAttr = 'data-code-annotation="' +  annotation + '"';
-        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
-        return selector;
-      }
-      const selectCodeLines = (annoteEl) => {
-        const doc = window.document;
-        const targetCell = annoteEl.getAttribute("data-target-cell");
-        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
-        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
-        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
-        const lineIds = lines.map((line) => {
-          return targetCell + "-" + line;
-        })
-        let top = null;
-        let height = null;
-        let parent = null;
-        if (lineIds.length > 0) {
-            //compute the position of the single el (top and bottom and make a div)
-            const el = window.document.getElementById(lineIds[0]);
-            top = el.offsetTop;
-            height = el.offsetHeight;
-            parent = el.parentElement.parentElement;
-          if (lineIds.length > 1) {
-            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-            height = bottom - top;
-          }
-          if (top !== null && height !== null && parent !== null) {
-            // cook up a div (if necessary) and position it 
-            let div = window.document.getElementById("code-annotation-line-highlight");
-            if (div === null) {
-              div = window.document.createElement("div");
-              div.setAttribute("id", "code-annotation-line-highlight");
-              div.style.position = 'absolute';
-              parent.appendChild(div);
-            }
-            div.style.top = top - 2 + "px";
-            div.style.height = height + 4 + "px";
-            div.style.left = 0;
-            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-            if (gutterDiv === null) {
-              gutterDiv = window.document.createElement("div");
-              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-              gutterDiv.style.position = 'absolute';
-              const codeCell = window.document.getElementById(targetCell);
-              const gutter = codeCell.querySelector('.code-annotation-gutter');
-              gutter.appendChild(gutterDiv);
-            }
-            gutterDiv.style.top = top - 2 + "px";
-            gutterDiv.style.height = height + 4 + "px";
-          }
-          selectedAnnoteEl = annoteEl;
-        }
-      };
-      const unselectCodeLines = () => {
-        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
-        elementsIds.forEach((elId) => {
-          const div = window.document.getElementById(elId);
-          if (div) {
-            div.remove();
-          }
-        });
-        selectedAnnoteEl = undefined;
-      };
-        // Handle positioning of the toggle
-    window.addEventListener(
-      "resize",
-      throttle(() => {
-        elRect = undefined;
-        if (selectedAnnoteEl) {
-          selectCodeLines(selectedAnnoteEl);
-        }
-      }, 10)
-    );
-    function throttle(fn, ms) {
-    let throttle = false;
-    let timer;
-      return (...args) => {
-        if(!throttle) { // first call gets through
-            fn.apply(this, args);
-            throttle = true;
-        } else { // all the others get throttled
-            if(timer) clearTimeout(timer); // cancel #2
-            timer = setTimeout(() => {
-              fn.apply(this, args);
-              timer = throttle = false;
-            }, ms);
-        }
-      };
-    }
-      // Attach click handler to the DT
-      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
-      for (const annoteDlNode of annoteDls) {
-        annoteDlNode.addEventListener('click', (event) => {
-          const clickedEl = event.target;
-          if (clickedEl !== selectedAnnoteEl) {
-            unselectCodeLines();
-            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
-            if (activeEl) {
-              activeEl.classList.remove('code-annotation-active');
-            }
-            selectCodeLines(clickedEl);
-            clickedEl.classList.add('code-annotation-active');
-          } else {
-            // Unselect the line
-            unselectCodeLines();
-            clickedEl.classList.remove('code-annotation-active');
-          }
-        });
-      }
-  const findCites = (el) => {
-    const parentEl = el.parentElement;
-    if (parentEl) {
-      const cites = parentEl.dataset.cites;
-      if (cites) {
-        return {
-          el,
-          cites: cites.split(' ')
-        };
-      } else {
-        return findCites(el.parentElement)
-      }
-    } else {
-      return undefined;
-    }
-  };
-  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
-  for (var i=0; i<bibliorefs.length; i++) {
-    const ref = bibliorefs[i];
-    const citeInfo = findCites(ref);
-    if (citeInfo) {
-      tippyHover(citeInfo.el, function() {
-        var popup = window.document.createElement('div');
-        citeInfo.cites.forEach(function(cite) {
-          var citeDiv = window.document.createElement('div');
-          citeDiv.classList.add('hanging-indent');
-          citeDiv.classList.add('csl-entry');
-          var biblioDiv = window.document.getElementById('ref-' + cite);
-          if (biblioDiv) {
-            citeDiv.innerHTML = biblioDiv.innerHTML;
-          }
-          popup.appendChild(citeDiv);
-        });
-        return popup.innerHTML;
+      }, function(instance) {
       });
     }
-  }
-});
-</script>
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
 </div> <!-- /content -->
 <script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
 (function() {

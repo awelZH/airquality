@@ -1,0 +1,194 @@
+---
+title: "Wirkungsmonitoring"
+lightbox: true
+---
+
+! WORK-IN-PROGRESS !
+
+Eine wichtige Fragestellung der Luftreinhaltung ist die der Wirkungsbeurteilung. Das heisst, haben Emissionsminderungsmassnahmen den gewünschten Effekt. Die Grundlage zur Beantwortung dieser Frage ist die Langzeitentwicklung der bilanzierten Emissionen, welche Aufschluss über Verbesserungen (oder Verschlechterungen) des quellspezifischen Schadstoffausstosses gibt. Die Emissionsbilanzierung enthält Annahmen, Verallgemeinerungen und deshalb Unicherheiten. Eine zentrale Art, die Emissionsbilanzierung zu verifizieren ist, den Verlauf der gemessenen Immissionen mit dem der bilanzierten Emissionen zu vergleichen. Der Vergleich ist immissionsseitig ebenfalls mit Unsicherheiten behaftet, denn Messungen finden immer punktuell statt, während die Emissionsbilanzierung ein grösseres Gebiet zusammenfasst. Zudem erwschwert der zeitlich schwankende Einfluss der Witterung und Klimaentwicklung auf die gemessenen Immissionen sowie teils die realen Emissionen den direkten Vergleich. Um diese Unsicherheit zu minimieren, kann man mit Hilfe statistischer Modelle die Messdaten auf einen durchschnittlichen Witterungszustand "normalisieren" und erhält so einen hypothetischen Langzeitverlauf der Immissionen auf der Grundlage von Messungen, welcher besser mit dem Verlauf der Emissionen verglichen werden kann. Stimmt der Verlauf der Emissionen und mit dem der gemessenen und normalisierten Immissionen qualitativ überein, so wird die Emissionsbilanzierung auf Grundlage der Messdaten allgemein bestätigt. Hier nutzen wir die Methodik des R-packages [rmweather](https://CRAN.R-project.org/package=rmweather) (siehe auch [Grange et al., 2018](https://doi.org/10.5194/acp-18-6223-2018)), um Langzeitmessreihen im Kanton Zürich statistisch zu normalisieren. 
+
+
+```{r}
+# plots are built from the output data by the scripts in report/plots (usable in the console as well)
+withr::with_dir("..", {
+  source("report/plots/_plot_setup.R", encoding = "UTF-8")
+  source("report/plots/_plot_trends.R", encoding = "UTF-8")
+})
+plots <- plots_trends
+```
+
+
+
+### Übersicht Entwicklung Schadstoffausstoss
+
+```{r}
+#| label: trends-rel-allemissions
+airquality.methods::get_plot(plots, "timeseries_emissions")
+```
+
+
+
+### Vergleich Entwicklung Schadstoffausstoss mit Messdaten und normalisierten Trends
+
+### Stickoxide
+
+::: {.panel-tabset}
+
+#### einfach
+
+```{r}
+#| label: trends-rel-nox
+# #| fig.asp: 1.25
+airquality.methods::get_plot(plots, "timeseries_pollutant", "Stickoxide | Stickstoffdioxid")
+```
+
+#### detailliert
+
+```{r}
+#| label: trends-rel-detail-nox
+airquality.methods::get_plot(plots, "timeseries_detailed_pollutant", "Stickoxide | Stickstoffdioxid")
+```
+
+:::
+
+### Feinstaub PM2.5
+
+beachte: Referenzjahr 2021 statt 2015 aufgrund Verfügbarkeit von Messdaten
+
+::: {.panel-tabset}
+
+#### einfach
+
+```{r}
+#| label: trends-rel-pm25
+airquality.methods::get_plot(plots, "timeseries_pollutant", "Feinstaub PM2.5")
+```
+
+#### detailliert
+
+```{r}
+#| label: trends-rel-detail-pm25
+airquality.methods::get_plot(plots, "timeseries_detailed_pollutant", "Feinstaub PM2.5")
+```
+
+:::
+
+### Feinstaub PM10
+
+::: {.panel-tabset}
+
+#### einfach
+
+```{r}
+#| label: trends-rel-pm10
+airquality.methods::get_plot(plots, "timeseries_pollutant", "Feinstaub PM10")
+```
+
+#### detailliert
+
+```{r}
+#| label: trends-rel-detail-pm10
+airquality.methods::get_plot(plots, "timeseries_detailed_pollutant", "Feinstaub PM10")
+```
+
+:::
+
+### Russ im Feinstaub
+
+beachte: Referenzjahr 2020 statt 2015 aufgrund Verfügbarkeit von Messdaten
+
+::: {.panel-tabset}
+
+#### einfach
+
+```{r}
+#| label: trends-rel-ebc
+airquality.methods::get_plot(plots, "timeseries_pollutant", "Russ im Feinstaub")
+```
+
+#### detailliert
+
+```{r}
+#| label: trends-rel-detail-ebc
+airquality.methods::get_plot(plots, "timeseries_detailed_pollutant", "Russ im Feinstaub")
+```
+
+:::
+
+### Ozon
+
+::: {.panel-tabset}
+
+#### einfach
+
+```{r}
+#| label: trends-rel-o3
+airquality.methods::get_plot(plots, "timeseries_pollutant", "Ozon, typische Spitzenbelastung")
+```
+
+#### detailliert
+
+WORK-IN-PROGRESS
+
+<!-- ```{r} -->
+<!-- #| label: trends-rel-detail-o3 -->
+<!-- airquality.methods::get_plot(plots, "timeseries_detailed_pollutant", "Ozon, typische Spitzenbelastung") -->
+<!-- ``` -->
+
+:::
+
+<!-- ### Ammoniak und reduzierter Stickstoff -->
+
+<!-- beachte: Referenzjahr 2020 statt 2015 aufgrund Verfügbarkeit von Messdaten -->
+
+<!-- ::: {.panel-tabset} -->
+
+<!-- ```{r} -->
+<!-- #| label: trends-rel-nhx -->
+<!-- airquality.methods::get_plot(plots, "timeseries_pollutant", "Ammoniak | reduzierter Stickstoff") -->
+<!-- ``` -->
+
+<!-- #### detailliert -->
+
+<!-- WORK-IN-PROGRESS -->
+
+<!-- ```{r} -->
+<!-- #| label: trends-rel-detail-nhx -->
+<!-- airquality.methods::get_plot(plots, "timeseries_detailed_pollutant", "Ammoniak | reduzierter Stickstoff") -->
+<!-- ``` -->
+
+<!-- ::: -->
+
+<!-- ### Stickstoffeinträge in empfindliche Ökosysteme -->
+
+<!-- WORK-IN-PROGRESS -->
+
+
+
+<!-- ### Kohlenmonoxid -->
+
+
+<!-- ```{r} -->
+<!-- #| label: trends-rel-co -->
+<!-- airquality.methods::get_plot(plots, "timeseries_pollutant", "Kohlenstoffmonoxid") -->
+<!-- ``` -->
+
+
+
+<!-- ### Flüchtige organische Verbindungen -->
+
+<!-- ```{r} -->
+<!-- #| label: trends-rel-nmvoc -->
+<!-- airquality.methods::get_plot(plots, "timeseries_pollutant", "nicht-Methan Kohlenwasserstoffe") -->
+<!-- ``` -->
+
+
+
+<!-- ### Schwefeldioxid -->
+
+<!-- ```{r} -->
+<!-- #| label: trends-rel-so2 -->
+<!-- airquality.methods::get_plot(plots, "timeseries_pollutant", "Schwefeldioxid") -->
+<!-- ``` -->
+
+
